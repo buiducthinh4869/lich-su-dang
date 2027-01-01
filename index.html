@@ -70,7 +70,6 @@ ul.b strong{display:block;color:var(--accent)}.y ul.b strong{color:var(--gold)}
 .cuoi{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .sua-on [data-e]{outline:1px dashed var(--gold);outline-offset:3px;border-radius:4px;cursor:text;min-width:1em}.sua-on [data-e]:hover{background:color-mix(in srgb,var(--gold) 12%,transparent)}.sua-on [data-e]:focus{outline:2px solid var(--gold)}
 .thanhsua{position:sticky;top:60px;z-index:10;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--gold-soft);border:1px solid var(--gold);border-radius:12px;padding:10px 14px;margin:0 0 18px;font-size:14.5px}.thanhsua span{flex:1 1 220px}.thanhsua .btn:disabled{opacity:.5;cursor:default}
-dialog{max-width:520px;width:calc(100% - 32px);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:22px 24px}dialog::backdrop{background:rgba(20,6,6,.6)}dialog h3{margin:0 0 6px;font-size:20px}dialog p{margin:0 0 10px}dialog ol{padding-left:20px;margin:0 0 14px}dialog li{margin:5px 0}dialog label{font-weight:600;display:block}dialog input{display:block;width:100%;margin:6px 0 10px;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}#maLoi{color:var(--accent);font-weight:600}.nho{font-size:13.5px;color:var(--muted)}dialog .row{margin:0}
 /* podcast */
 .td{font-size:clamp(26px,3vw,36px);margin:0 0 4px}
 .bia{display:block;border-radius:12px;border:1px solid var(--line);background:url(img/canh-sang.webp) no-repeat}[data-theme="dark"] .bia{background-image:url(img/canh-toi.webp)}
@@ -110,7 +109,6 @@ footer{color:var(--muted);font-size:13.5px;text-align:center;padding:0 20px 34px
 <main id="main"></main>
 <footer>Tổng hợp từ đề cương môn học, có chỉnh sửa và bổ sung. Hãy đối chiếu với giáo trình khi có khác biệt.</footer>
 <div id="pl" hidden><div><b id="plT"></b><audio id="au" controls preload="none"></audio><button class="btn" id="lui">−15 giây</button><button class="btn" id="toi">+15 giây</button><label class="toc">Tốc độ <select id="tocdo"></select></label><button class="btn" id="dong" aria-label="Đóng trình phát">✕</button></div></div>
-<dialog id="hopMa"><form id="maForm"><h3>Nối với GitHub để đăng</h3><p>Chỉ làm một lần trên mỗi trình duyệt.</p><ol><li>Mở <a href="https://github.com/settings/personal-access-tokens/new?name=lich-su-dang&contents=write" target="_blank" rel="noopener">trang tạo mã của GitHub</a>.</li><li>Ở Repository access, chọn Only select repositories, rồi chọn <b>lich-su-dang</b>.</li><li>Ở Permissions, đặt <b>Contents</b> là <b>Read and write</b>.</li><li>Bấm Generate token, rồi dán mã vào đây.</li></ol><label>Mã GitHub<input id="ma" type="password" autocomplete="off" required></label><p id="maLoi" role="alert"></p><p class="nho">Mã được lưu trong trình duyệt này và chỉ gửi tới GitHub. Đừng làm trên máy dùng chung.</p><div class="row"><button class="btn chinh">Lưu mã và đăng</button><button class="btn" type="button" id="maHuy">Để sau</button></div></form></dialog>
 <script src="noi-dung.js"></script>
 <script src="podcast.js"></script>
 <script>
@@ -123,8 +121,8 @@ $("#theme").onclick=()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":
 $("#moc").innerHTML=[[12,92,1,"1930"],[17.7,63,2,"1941"],[32,45,3,"1945"],[55.8,68,5,"1960"],[80.5,76,6,"1979–1986"],[92,30,8,"1996 đến nay"]].map(m=>`<button style="left:${m[0]}%;top:${m[1]}%" data-c="${m[2]}" aria-label="Mở câu ${m[2]}, năm ${m[3]}">${m[3]}</button>`).join("");
 const ul=(a,k)=>`<ul class="b">${a.map((x,i)=>`<li><strong data-e="${k}.${i}.0">${x[0]}</strong><span data-e="${k}.${i}.1">${x[1]}</span></li>`).join("")}</ul>`;
 const khoi=(h,k,c="")=>{const a=CAU[st.c-1][k];return a&&a.length?`<section class="k ${c}"><h3>${h}</h3>${ul(a,k)}</section>`:""};
-// ---- Sửa câu chữ: nháp nằm trên máy, bản đã đăng nằm trong sua.json ----
-const GOC=structuredClone(CAU),KHOA="buiducthinh4869/lich-su-dang";let SUA={},NHAP=kho.get("nhap",{}),dangSua=false,choDang=false;
+// ---- Sửa câu chữ: nháp nằm trên máy, bản đã đăng nằm ở Apps Script (cong-cu/luu-sua.gs) ----
+const GOC=structuredClone(CAU),NOILUU="https://script.google.com/macros/s/AKfycbwHNgTN7Nob2Eyj5iKowu3MeLeGpvZThiyKnqfNgx_mFi1V94DZU4hmmC2LESXovDDp8Q/exec";let SUA={},NHAP=kho.get("nhap",{}),dangSua=false,choDang=false;
 const layO=(g,k)=>{const d=k.split("."),c=d.pop();let o=g[d.shift()-1];for(const x of d)o=o&&o[x];return[o,c]};
 const gocCua=k=>{const[o,c]=layO(GOC,k);return o?o[c]:undefined};
 function sach(x,tho){const t=document.createElement("template");t.innerHTML=String(x);const di=n=>[...n.childNodes].map(c=>{if(c.nodeType===3)return c.data.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");if(c.nodeType!==1||/^(SCRIPT|STYLE)$/.test(c.tagName))return"";const s=di(c),g={B:"b",STRONG:"b",I:"i",EM:"i"}[c.tagName];if(c.tagName==="BR")return tho?" ":"<br>";if(/^(DIV|P)$/.test(c.tagName))return(tho?" ":"<br>")+s;return g&&!tho&&s?`<${g}>${s}</${g}>`:s}).join("");return di(t.content).replace(/\u00a0/g," ").replace(/^(<br>|\s)+|(<br>|\s)+$/g,"")}
@@ -133,15 +131,12 @@ function apSua(){CAU.forEach((c,i)=>Object.assign(c,structuredClone(GOC[i])));co
 function donNhap(){for(const k in NHAP){const g=gocCua(k),n=NHAP[k];if(g===undefined||n.goc!==g||n.moi===(SUA[k]&&SUA[k].goc===g?SUA[k].moi:g))delete NHAP[k]}kho.set("nhap",NHAP)}
 function ghiO(e){const k=st.c+"."+e.dataset.e,g=gocCua(k);if(g===undefined)return;NHAP[k]={goc:g,moi:sach(e.innerHTML,/\.(ten|hoi)$/.test(k))||g};kho.set("nhap",NHAP);apSua();veThanh()}
 function veThanh(s){const t=$("#suaTT");if(t)t.textContent=s||(Object.keys(NHAP).length?`${Object.keys(NHAP).length} chỗ sửa đã lưu trên máy này, chưa đăng`:"Bấm vào chữ để sửa. Máy tự lưu khi bạn gõ.");const n=$("#dang");if(n)n.disabled=choDang||!Object.keys(NHAP).length}
-const api=(t,o={})=>fetch(`https://api.github.com/repos/${KHOA}/contents/sua.json`+(o.method?"":"?t="+Date.now()),{...o,headers:{Authorization:"Bearer "+t,Accept:"application/vnd.github+json"}});
-async function dangLen(){const t=kho.get("ma","");if(!t){$("#hopMa").showModal();return}
-  choDang=true;veThanh("Đang đăng…");let loi="";
-  try{for(let lan=0;lan<2;lan++){const r=await api(t);if(!r.ok)throw r.status;const f=await r.json(),cu=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\s/g,"")),c=>c.charCodeAt(0)))||"{}"),moi=gop(cu,NHAP);
-    let b="";new TextEncoder().encode(JSON.stringify(moi,null,1)).forEach(c=>b+=String.fromCharCode(c));
-    const q=await api(t,{method:"PUT",body:JSON.stringify({message:"Sửa câu chữ trên web",content:btoa(b),sha:f.sha})});
-    if(q.ok){SUA=moi;kho.set("daDang",moi);kho.set("lucDang",Date.now());donNhap();apSua();loi="";break}loi=q.status;if(q.status!==409)break}}catch(e){loi=e}
-  choDang=false;if(loi===401||loi===403||loi===404){kho.set("ma","");$("#maLoi").textContent="Mã không dùng được. Kiểm tra lại quyền Contents: Read and write và repo lich-su-dang.";$("#hopMa").showModal()}
-  veThanh(loi?"Chưa đăng được. Bản sửa vẫn còn trên máy này.":"Đã đăng. Khoảng 1–2 phút nữa mọi người sẽ thấy.")}
+const bam=s=>{let a=5381;for(const c of String(s))a=(a*33^c.codePointAt(0))>>>0;return a.toString(36)};
+const tuMay=o=>{const r={};for(const k in o){const g=gocCua(k);if(typeof g==="string"&&o[k]&&o[k].g===bam(g))r[k]={goc:g,moi:o[k].m}}return r};
+async function goiMay(them){const r=await fetch(NOILUU,them?{method:"POST",body:JSON.stringify({them})}:{}),d=await r.json();if(!d.ok)throw Error(d.loi||"lỗi");return tuMay(d.sua)}
+async function dangLen(){choDang=true;veThanh("Đang đăng…");const gui=structuredClone(NHAP),them={};for(const k in gui)them[k]={g:bam(gui[k].goc),m:gui[k].moi===gui[k].goc?null:gui[k].moi};let loi=false;
+  try{SUA=await goiMay(them);kho.set("daDang",SUA);donNhap();apSua()}catch(e){loi=true}
+  choDang=false;const con=Object.keys(NHAP).length;veThanh(loi?"Chưa đăng được. Bản sửa vẫn còn trên máy này, hãy thử lại.":con?undefined:"Đã đăng. Mọi người mở trang là thấy.")}
 
 function veCau(){
   if(dangSua)st.che=false;const c=CAU.find(x=>x.n===st.c)||CAU[0],tap=TAP.find(t=>t.n===c.tap),x=st.xong.includes(c.n);
@@ -223,10 +218,9 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-c],[data-p
   else if(b.dataset.nghe)phat(+b.dataset.nghe,vt[b.dataset.nghe]||0);
   else if(b.dataset.toi)$("#p"+b.dataset.toi).scrollIntoView();
   else if(b.dataset.s!==undefined){if(String(getSelection()))return;phat(st.p,+b.dataset.s)}});
-$("#maForm").onsubmit=e=>{e.preventDefault();const v=$("#ma").value.trim();if(!v)return;kho.set("ma",v);$("#ma").value="";$("#maLoi").textContent="";$("#hopMa").close();dangLen()};$("#maHuy").onclick=()=>$("#hopMa").close();
+try{localStorage.removeItem("lsd.ma");localStorage.removeItem("lsd.lucDang")}catch(e){}
 SUA=kho.get("daDang",{});apSua();doc();
-fetch("sua.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(s=>{const truoc=JSON.stringify(gop(SUA,NHAP)),cho=kho.get("daDang",null);
-  if(cho&&JSON.stringify(cho)!==JSON.stringify(s)&&Date.now()-kho.get("lucDang",0)<6e5)return;SUA=s;kho.set("daDang",s);donNhap();apSua();if(st.t==="nd"&&!dangSua&&JSON.stringify(gop(SUA,NHAP))!==truoc)veCau()}).catch(()=>{});
+goiMay().then(s=>{if(choDang)return;const truoc=JSON.stringify(gop(SUA,NHAP));SUA=s;kho.set("daDang",s);donNhap();apSua();if(st.t==="nd"&&!dangSua&&JSON.stringify(gop(SUA,NHAP))!==truoc){const y=scrollY;veCau();scrollTo(0,y)}else if(dangSua)veThanh()}).catch(()=>{});
 </script>
 </body>
 </html>
