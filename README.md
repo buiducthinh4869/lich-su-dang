@@ -5,6 +5,6 @@ Trang tĩnh ôn tập 11 câu hỏi tự luận môn Lịch sử Đảng Cộng 
 - **Nội dung chính:** bối cảnh, nội dung, ý nghĩa, mạch nối giữa các câu, gợi ý mở bài và kết bài. Có chế độ che nội dung để tự nhớ.
 - **Podcast:** 5 tập, mỗi tập một trang riêng, kèm trang bản lời. Bấm vào đoạn nào thì nghe từ đoạn đó, chọn tốc độ từ 0,75× đến 2×.
 
-Sửa nội dung trong `noi-dung.js`. Cách làm podcast nằm trong `cong-cu/`.
+Sửa câu chữ ngay trên trang bằng nút "Sửa câu chữ" (bản đã đăng nằm trong `sua.json`), hoặc sửa bản gốc trong `noi-dung.js`. Cách làm podcast nằm trong `cong-cu/`.
 
 Nội dung tổng hợp từ đề cương môn học, có chỉnh sửa và bổ sung, chỉ phục vụ ôn tập. Hãy đối chiếu với giáo trình khi có khác biệt.
