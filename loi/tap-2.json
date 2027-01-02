@@ -1,309 +1,310 @@
 [
  {
-  "ten": "Mở kho bạc ra",
+  "ten": "Khi trung thành nghĩa là thay đổi",
   "doan": [
    {
     "t": 0.4,
-    "x": "Chào các bạn, chúng ta gặp lại nhau ở tập hai."
+    "x": "Chào các bạn. Tập này, chúng ta học câu hai, Hội nghị Trung ương tám, tháng năm năm 1941."
    },
    {
-    "t": 3.6,
-    "x": "Tập trước dừng ở mùa thu năm 1945. Cờ đỏ sao vàng bay khắp nơi, và ngày mùng hai tháng chín, bản Tuyên ngôn Độc lập được đọc ở Ba Đình. Nếu đây là một bộ phim, thì chữ hết sẽ hiện ra ở đó."
+    "t": 7.6,
+    "x": "Tôi bắt đầu bằng một câu hỏi về đời thường. Bạn đã từng rất tin vào một điều, theo đuổi nó nhiều năm, rồi một ngày nhận ra rằng, lúc này phải gác nó lại chưa? Không phải vì nó sai. Mà vì có một việc còn gấp hơn, và nếu không làm việc ấy trước, thì điều mình tin cũng chẳng bao giờ thành."
    },
    {
-    "t": 20.4,
-    "x": "Nhưng lịch sử không dừng ở cảnh đẹp nhất. Hãy hình dung buổi sáng hôm sau. Những người vừa tuyên bố độc lập ngồi vào bàn làm việc, và phải trả lời những câu hỏi rất trần trụi. Trong kho còn bao nhiêu tiền? Gần như không còn gì. Dân có gì ăn không? Nhiều nơi không. Có nước nào công nhận mình không? Chưa một nước nào."
-   },
-   {
-    "t": 44.8,
-    "x": "Giành chính quyền mất khoảng nửa tháng. Giữ được nó, mới là câu chuyện của tập này. Chúng ta sẽ đi qua ba câu hỏi thi, và cả ba xoay quanh một câu hỏi lớn. Khi trong tay có rất ít, thì nên giữ cái gì, và chịu mất cái gì?"
+    "t": 28.1,
+    "x": "Đó chính là tình thế của những người ngồi trong một cái lán nhỏ ở Cao Bằng, mùa hè năm 1941. Hiểu được nỗi khó của họ, các bạn sẽ không cần học thuộc câu này."
    }
   ],
-  "chot": "Ba câu thi của tập này cùng một mạch: giành được rồi thì giữ bằng cách nào."
+  "chot": "Trọng tâm câu 2: vì sao gác lại khẩu hiệu ruộng đất lại là một bước trưởng thành."
  },
  {
-  "ten": "Ngàn cân treo sợi tóc",
+  "ten": "Mười một năm đi vòng",
   "doan": [
    {
-    "t": 61.3,
-    "x": "Câu ba hỏi về thuận lợi và khó khăn sau Cách mạng Tháng Tám. Hầu hết bài làm sẽ kẻ hai cột rồi liệt kê. Chúng ta đi cách khác, ta xem những khó khăn ấy nối với nhau thế nào."
+    "t": 41.5,
+    "x": "Giữa Cương lĩnh năm 1930 mà ta học ở tập trước, và hội nghị hôm nay, có một khúc quanh. Đề cương nói rất ít về nó, trong khi nó lại là chìa khóa."
    },
    {
-    "t": 73.5,
-    "x": "Bắt đầu từ cái đói. Mùa xuân năm ấy, khoảng hai triệu người đã chết vì đói. Hơn nửa ruộng đất bỏ hoang. Người còn sống thì yếu, mà người yếu thì không cày được, không cày được thì vụ sau lại đói. Cái đói tự nuôi chính nó."
+    "t": 53.8,
+    "x": "Chỉ tám tháng sau hội nghị hợp nhất, tháng mười năm 1930, Đảng có một văn kiện mới, là Luận cương chính trị. Luận cương có nhiều điểm đúng, nhưng nó đặt nặng đấu tranh giai cấp, chưa nêu bật được rằng, ở xứ này, mâu thuẫn lớn nhất là giữa cả dân tộc với đế quốc. Nó cũng e dè với các tầng lớp ngoài công nông. Cách nghĩ rộng rãi của Cương lĩnh, trong nhiều năm, bị xem là chưa đủ tính giai cấp."
    },
    {
-    "t": 92.6,
-    "x": "Rồi đến cái dốt. Hơn chín phần mười dân số không biết chữ. Các bạn thử nghĩ, một nước vừa tuyên bố rằng dân là chủ, mà người chủ ấy không đọc nổi tên ứng cử viên trên lá phiếu. Cho nên mù chữ khi ấy không chỉ là chuyện giáo dục. Nó là chuyện quyền làm chủ có thật hay không."
+    "t": 86.7,
+    "x": "Tôi kể điều này không phải để chê ai. Những người viết Luận cương còn rất trẻ, rất tận tụy, nhiều người đã hy sinh trong tù. Tôi kể, để các bạn thấy rằng, đường lối đúng không tự nhiên được công nhận. Nó phải đi một vòng mười một năm, rồi mới trở về."
    },
    {
-    "t": 112.3,
-    "x": "Rồi đến kho tiền trống rỗng. Không có tiền thì không nuôi được quân, không mở được trường, không mua được gạo."
-   },
-   {
-    "t": 121.8,
-    "x": "Và trùm lên tất cả là giặc ngoài. Từ vĩ tuyến mười sáu ra Bắc, khoảng hai mươi vạn quân Tưởng Giới Thạch, kéo theo các nhóm Việt Quốc, Việt Cách. Từ vĩ tuyến mười sáu vào Nam, quân Anh, mở đường cho Pháp trở lại. Cả nước còn khoảng sáu vạn quân Nhật chưa giải giáp. Ngày hai mươi ba tháng chín, mới ba tuần sau lễ độc lập, súng Pháp đã nổ ở Sài Gòn."
-   },
-   {
-    "t": 151.4,
-    "x": "Đói thì khó đánh giặc. Dốt thì khó quản lý. Nghèo thì khó làm cả hai. Mà giặc thì không đợi. Đó mới thật sự là ngàn cân treo sợi tóc, không phải vì có nhiều khó khăn, mà vì chúng siết vào nhau."
+    "t": 107.6,
+    "x": "Và nơi nó trở về, là một lán nhỏ giữa núi rừng Pác Bó."
    }
   ],
-  "cau": "3",
-  "chot": "Khi phân tích khó khăn, hãy chỉ ra vòng xoáy: đói, dốt, kho rỗng và giặc ngoài làm trầm trọng lẫn nhau."
+  "chot": "Mạch ngầm nối câu 1 với câu 2: Cương lĩnh đặt dân tộc lên trước, Luận cương nghiêng về giai cấp, Trung ương 8 đưa dân tộc trở lại vị trí hàng đầu."
  },
  {
-  "ten": "Sợi tóc bện bằng gì",
+  "ten": "Một cổ hai tròng",
   "doan": [
    {
-    "t": 165.2,
-    "x": "Vậy thuận lợi ở đâu?"
+    "t": 112.8,
+    "x": "Hãy nhìn thế giới lúc ấy. Tháng chín năm 1939, chiến tranh thế giới bùng nổ. Tháng sáu năm 1940, nước Pháp, cái đế quốc mà người Việt tưởng không gì đánh nổi, thua Đức chỉ sau vài tuần."
    },
    {
-    "t": 166.8,
-    "x": "Ở bên ngoài, chủ nghĩa phát xít vừa sụp đổ, Liên Xô lớn mạnh lên, và khắp Á, Phi, Mỹ Latinh, các dân tộc thuộc địa cùng đứng dậy. Gió đang đổi chiều. Nhưng các bạn nhớ, gió thuận không có nghĩa là có người chèo hộ. Không nước lớn nào công nhận ta cả."
+    "t": 128.1,
+    "x": "Ở Đông Dương, tháng chín năm 1940, quân Nhật kéo vào. Chính quyền Pháp ở đây nhanh chóng nhượng bộ, rồi cùng Nhật cai trị. Người dân từ chỗ đeo một cái tròng, nay đeo hai. Pháp thu thuế, Nhật bắt nhổ lúa trồng đay. Nông dân khổ đã đành, mà người buôn bán, chủ xưởng, cả một số địa chủ cũng điêu đứng."
    },
    {
-    "t": 186.3,
-    "x": "Ở trong nước, thuận lợi lớn nhất là một thứ không cân đo được. Đó là lòng dân. Một người hôm qua còn là dân nô lệ, hôm nay được gọi là công dân. Một người tá điền, lần đầu có người hỏi ý kiến anh về việc nước. Khi người ta được trao một phẩm giá mà cả đời chưa từng có, người ta sẽ giữ nó bằng mọi giá."
+    "t": 152.9,
+    "x": "Chính chỗ này là mấu chốt. Khi ách áp bức đè lên tất cả mọi người, thì điều chia rẽ họ, tự nhiên nhỏ lại. Điều chung, là mất nước, thì lớn lên."
    },
    {
-    "t": 212.9,
-    "x": "Ta còn có Đảng, có Chủ tịch Hồ Chí Minh, có chính quyền từ trung ương tới làng xã, có lực lượng vũ trang đang lớn lên."
+    "t": 164.1,
+    "x": "Cùng lúc đó, lòng dân đã sôi. Bắc Sơn, Nam Kỳ, Đô Lương, ba cuộc nổi dậy trong vòng chưa đầy nửa năm. Tất cả đều bị dìm trong máu. Người ta sẵn sàng chết, nhưng sức còn lẻ tẻ, và thời cơ chưa tới."
    },
    {
-    "t": 222.9,
-    "x": "Hãy so hai bên. Khó khăn thì nằm ở vật chất, ở trước mắt. Thuận lợi thì nằm ở lòng người, ở lâu dài. Nếu chỉ đếm súng và tiền, ai cũng đoán chính quyền này không sống nổi vài tháng. Nó đã sống. Điều ấy cho ta thấy, lòng dân không phải là một cách nói cho hay. Nó là một lực lượng có thật. Nhưng với một điều kiện, chính quyền phải biết làm gì với nó."
+    "t": 179.6,
+    "x": "Đầu năm 1941, Nguyễn Ái Quốc về nước, sau ba mươi năm xa Tổ quốc. Tháng năm, ông chủ trì Hội nghị Trung ương lần thứ tám."
+   },
+   {
+    "t": 190.3,
+    "x": "À, các bạn cẩn thận một chi tiết. Đức tấn công Liên Xô ngày hai mươi hai tháng sáu năm 1941, tức là sau hội nghị hơn một tháng. Nhiều đề cương viết nó thành bối cảnh của hội nghị. Các bạn đừng viết theo."
    }
   ],
-  "cau": "3",
-  "chot": "Khó khăn thiên về vật chất, trước mắt. Thuận lợi thiên về chính trị, tinh thần, lâu dài. Vì thế hiểm nghèo nhưng không tuyệt vọng."
+  "chot": "Dưới hai tầng áp bức, mọi giai cấp cùng mất quyền lợi. Vì thế mâu thuẫn dân tộc nổi lên trên mâu thuẫn giai cấp."
  },
  {
-  "ten": "Việc đầu tiên là cơm và chữ",
+  "ten": "Người trở về",
   "doan": [
    {
-    "t": 250.3,
-    "x": "Chính quyền đã làm gì? Ngày mùng ba tháng chín, một ngày sau lễ độc lập, Chính phủ họp phiên đầu. Và các bạn để ý, việc được nêu lên trước hết không phải là súng đạn. Mà là cứu đói, rồi diệt dốt."
+    "t": 206.2,
+    "x": "Ngày hai mươi tám tháng một năm 1941, một người đàn ông gầy, đã ngoài năm mươi tuổi, bước qua cột mốc biên giới ở Cao Bằng. Ba mươi năm trước ông ra đi từ miền Nam, nay trở về từ phía Bắc."
    },
    {
-    "t": 264.8,
-    "x": "Ngày hai mươi lăm tháng mười một, Trung ương ra Chỉ thị Kháng chiến – Kiến quốc. Các bạn nhớ giúp tôi, đây là văn kiện trung tâm của câu bốn. Tên của nó đã nói hết. Kháng chiến là giữ nước. Kiến quốc là dựng nước. Hai việc làm cùng lúc, vì thiếu việc này thì việc kia không đứng được."
+    "t": 223.8,
+    "x": "Ông ở trong hang Pác Bó. Hang ẩm, lạnh, mưa thì rắn bò vào. Bàn làm việc là một phiến đá bên suối. Bữa ăn nhiều hôm chỉ có cháo ngô, rau rừng. Ông đặt tên cho con suối, cho ngọn núi, và mở lớp dạy cán bộ bằng những lời rất dễ hiểu."
    },
    {
-    "t": 287.1,
-    "x": "Chỉ thị nói, mục tiêu vẫn là giải phóng dân tộc, nhưng lúc này là giữ vững độc lập. Nó nêu bốn nhiệm vụ. Củng cố chính quyền. Chống thực dân Pháp xâm lược. Bài trừ nội phản. Và cải thiện đời sống nhân dân."
+    "t": 241.5,
+    "x": "Vì sao lại chọn Cao Bằng? Vì nơi đây sát biên giới, lúc tiến lúc lui đều được. Nhưng quan trọng hơn, vì nơi đây dân tốt, phong trào đã có gốc. Ông từng nói ý rằng, căn cứ vững nhất không phải là núi, mà là lòng dân."
    },
    {
-    "t": 302.5,
-    "x": "Chống đói thì làm thế nào? Nhà nào cũng có một cái hũ. Trước khi nấu cơm, bốc ra một nắm gạo, bỏ vào hũ, để dành cho người đói hơn mình. Một nắm gạo thì nhỏ. Nhưng khi triệu nhà cùng làm, nó vừa cứu người, vừa làm một việc khác lớn hơn. Nó dạy cho một dân tộc cảm giác rằng, chúng ta thuộc về nhau. Rồi tăng gia sản xuất, bỏ các thứ thuế vô lý, giảm tô, chia ruộng của đế quốc và Việt gian. Đầu năm 1946, nạn đói cơ bản được đẩy lùi."
-   },
-   {
-    "t": 336.3,
-    "x": "Chống dốt thì có Bình dân học vụ. Tối đến, sau một ngày làm lụng, ông bà, cha mẹ, con cái cùng ngồi đánh vần bên ngọn đèn dầu. Đến cuối năm 1946, hơn hai triệu rưỡi người biết đọc, biết viết."
-   },
-   {
-    "t": 349.7,
-    "x": "Viết đến đây trong bài thi, các bạn thêm cho tôi một câu. Chính quyền chứng minh rằng nó là của dân, không phải bằng lời hứa, mà bằng cơm và bằng chữ. Cho nên khi cần, dân mới đứng ra giữ nó."
+    "t": 258.0,
+    "x": "Ba mươi năm đi qua nhiều nước, ông đã thấy các cuộc cách mạng thành và bại. Vì vậy, khi chủ trì hội nghị tháng năm, ông mang về hai thứ cùng lúc. Một là cái nhìn rộng về thế giới, biết chiến tranh sẽ đi về đâu. Hai là sự am hiểu rất sâu về chính dân tộc mình. Thiếu một trong hai, thì khó có được những quyết định của Trung ương tám."
    }
   ],
-  "cau": "4",
-  "chot": "Kháng chiến và kiến quốc là hai mặt của một việc: lo được đời sống cho dân thì dân mới bảo vệ chính quyền."
+  "chot": "Nguyễn Ái Quốc trực tiếp về nước chủ trì, mang theo tầm nhìn thế giới và sự am hiểu dân tộc."
  },
  {
-  "ten": "Lá phiếu đầu tiên",
+  "ten": "Ba hội nghị, một cú bẻ lái",
   "doan": [
    {
-    "t": 364.0,
-    "x": "Còn một việc nữa, mà ý nghĩa của nó sâu hơn nhiều người nghĩ. Đó là bầu cử."
+    "t": 283.7,
+    "x": "Các bạn cần biết một điều để không viết sai. Sự chuyển hướng này không xảy ra trong một lần họp. Một con tàu lớn không quay đầu ngay được, nó phải bẻ lái từ từ."
    },
    {
-    "t": 369.7,
-    "x": "Giữa lúc miền Nam đang đánh nhau, kho bạc trống không, người ta vẫn quyết tổ chức Tổng tuyển cử. Ngày mùng sáu tháng một năm 1946, người dân đủ mười tám tuổi, không phân biệt gái trai, giàu nghèo, đi bỏ phiếu. Hơn tám mươi chín phần trăm cử tri tham gia. Ở Nam Bộ, có nơi đi bầu dưới làn bom đạn, có cán bộ đã hy sinh để giữ hòm phiếu."
+    "t": 296.6,
+    "x": "Lần thứ nhất, tháng mười một năm 1939, Hội nghị Trung ương sáu, họp ở Bà Điểm, Hóc Môn. Chiến tranh vừa nổ ra được hai tháng. Hội nghị xác định, giải phóng dân tộc là mục tiêu hàng đầu, và lần đầu tiên nêu việc tạm gác khẩu hiệu cách mạng ruộng đất."
    },
    {
-    "t": 396.9,
-    "x": "Vì sao phải làm gấp, làm ngay lúc khó nhất?"
+    "t": 314.9,
+    "x": "Lần thứ hai, tháng mười một năm 1940, Hội nghị Trung ương bảy, họp ở Đình Bảng, Bắc Ninh. Hội nghị bàn về khởi nghĩa vũ trang, duy trì đội du kích Bắc Sơn. Nhưng trong nhận thức vẫn còn chỗ lưỡng lự, chưa thật dứt khoát đặt nhiệm vụ dân tộc cao hơn hẳn."
    },
    {
-    "t": 399.4,
-    "x": "Vì một chính quyền do cách mạng dựng lên, người ngoài có thể nói, đó chỉ là một nhóm người tự xưng. Còn một chính quyền do dân bầu ra, thì có tư cách để nói chuyện với bất kỳ nước nào. Lá phiếu hôm ấy biến khí thế của mùa thu, thành nền tảng pháp lý của một nhà nước."
+    "t": 336.9,
+    "x": "Lần thứ ba, tháng năm năm 1941, Trung ương tám. Đến đây, bánh lái được bẻ hết. Mọi điểm còn lửng lơ được nói cho rõ."
    },
    {
-    "t": 419.1,
-    "x": "Ba trăm ba mươi ba đại biểu được bầu. Ngày mùng hai tháng ba, Quốc hội họp phiên đầu, lập Chính phủ chính thức. Ngày mùng chín tháng mười một, bản Hiến pháp đầu tiên được thông qua. Từ lúc ấy, nước Việt Nam mới không chỉ có lá cờ và bài hát. Nó có luật gốc của mình."
+    "t": 348.3,
+    "x": "Vì thế, khi viết ý nghĩa, chữ chính xác là hoàn chỉnh. Trung ương tám hoàn chỉnh sự chuyển hướng chỉ đạo chiến lược, được mở đầu từ Trung ương sáu. Viết là mở đầu thì sai. Chỉ một chữ, mà người chấm biết ngay bạn có hiểu mạch hay không."
    }
   ],
-  "cau": "4",
-  "chot": "Tổng tuyển cử và Hiến pháp 1946 tạo nền tảng pháp lý, khiến chính quyền thành nhà nước do dân bầu ra."
+  "chot": "Trung ương 6 (11/1939) mở đầu, Trung ương 7 (11/1940) tiếp tục, Trung ương 8 (5/1941) hoàn chỉnh sự chuyển hướng."
  },
  {
-  "ten": "Nhân nhượng để giữ cái không thể mất",
+  "ten": "Gác lại một điều mình tin",
   "doan": [
    {
-    "t": 440.5,
-    "x": "Giờ ta đến phần căng thẳng nhất, cũng là phần hay bị nhớ nhầm nhất. Đối ngoại."
+    "t": 368.8,
+    "x": "Bây giờ, hãy hình dung cuộc họp ấy. Ngồi quanh đó là những người cộng sản. Họ vào Đảng vì tin rằng người cày phải có ruộng. Nhiều người đã ở tù vì niềm tin đó. Và hôm nay, họ phải quyết định, tạm gác khẩu hiệu cách mạng ruộng đất lại."
    },
    {
-    "t": 445.7,
-    "x": "Trước mặt là nhiều đội quân. Nếu đánh tất cả, thì chắc chắn thua. Vậy câu hỏi không phải là đánh hay không đánh, mà là, ai mới là kẻ nguy hiểm nhất?"
+    "t": 385.6,
+    "x": "Khó chứ. Gác một điều mình không tin thì dễ. Gác một điều mình rất tin, vì một điều còn lớn hơn, mới là khó."
    },
    {
-    "t": 456.2,
-    "x": "Chỉ thị trả lời rất rõ. Kẻ thù chính là thực dân Pháp. Quân Tưởng thì tham, thì quấy phá, nhưng trước sau họ sẽ phải rút về, vì nội chiến bên nước họ. Còn Pháp thì muốn ở lại làm chủ. Một bên đến để lấy của. Một bên đến để lấy nước."
+    "t": 393.9,
+    "x": "Lý lẽ của hội nghị rất thẳng. Nếu không giải phóng được dân tộc, thì quyền lợi của giai cấp, đến vạn năm cũng không đòi lại được. Nói theo cách của ta, khi cả ngôi nhà đang cháy, thì đừng cãi nhau xem ai ở phòng nào."
    },
    {
-    "t": 474.3,
-    "x": "Cho nên bước thứ nhất, hòa với Tưởng, để đánh Pháp ở miền Nam. Khẩu hiệu là Hoa – Việt thân thiện. Ta cung cấp lương thực cho họ, trong khi dân mình còn đói. Ta nhận tiền mất giá của họ. Ta nhường bảy mươi ghế trong Quốc hội cho các đảng thân Tưởng. Và tháng mười một năm 1945, Đảng tuyên bố tự giải tán, thật ra là rút vào hoạt động bí mật, để đối phương không còn cớ gây sự."
+    "t": 410.7,
+    "x": "Từ quyết định gốc ấy, những nội dung khác nối ra rất tự nhiên. Các bạn nghe xem có phải không nhé."
    },
    {
-    "t": 505.2,
-    "x": "Các bạn thử nghĩ xem, những người trong cuộc thấy thế nào? Chắc là đau. Nhưng hãy nhìn kỹ, họ nhường những gì. Gạo, tiền, ghế, cái tên. Và họ không nhường gì? Chính quyền."
+    "t": 418.0,
+    "x": "Đã đặt dân tộc lên trên hết, thì phải tập hợp tất cả mọi người yêu nước. Thế là có Mặt trận Việt Minh, không phân biệt thợ thuyền, dân cày, phú nông, địa chủ, tư bản bản xứ."
    },
    {
-    "t": 518.3,
-    "x": "Rồi tình thế đổi. Ngày hai mươi tám tháng hai năm 1946, ở Trùng Khánh, Pháp và Tưởng ký với nhau một hiệp ước. Pháp được ra Bắc thay quân Tưởng. Hai nước lớn mua bán với nhau, trên lưng nước thứ ba. Đề cương của các bạn quên mất mốc này, mà thiếu nó thì không hiểu được bước tiếp theo."
+    "t": 432.3,
+    "x": "Đã là việc của dân tộc, thì mỗi dân tộc phải tự quyết lấy mình. Thế là vấn đề được giải quyết trong khuôn khổ từng nước, Việt Nam, Lào, Campuchia, mỗi nước một mặt trận riêng, mà vẫn đoàn kết với nhau."
    },
    {
-    "t": 543.1,
-    "x": "Lúc này chỉ còn hai cách. Một là đánh Pháp ngay, khi quân Tưởng còn ở đó, nghĩa là có thể phải đánh cả hai. Hai là bắt tay tạm với Pháp, để đẩy quân Tưởng về nước. Ta chọn cách hai. Ngày mùng sáu tháng ba, Hiệp định Sơ bộ được ký. Mười lăm nghìn quân Pháp được ra Bắc, có thời hạn. Đổi lại, hai mươi vạn quân Tưởng phải đi."
+    "t": 447.9,
+    "x": "Đã là công của toàn dân, thì nhà nước sau này cũng phải là của toàn dân. Thế là không nói lập chính quyền Xô viết công nông nữa, mà nói lập nước Việt Nam Dân chủ Cộng hòa."
    },
    {
-    "t": 570.0,
-    "x": "Hòa với Tưởng để đánh Pháp. Rồi hòa với Pháp để đuổi Tưởng. Nhìn bên ngoài thì như đổi ý. Nhìn bên trong thì chỉ có một ý, không bao giờ để mình phải đánh hai kẻ thù cùng lúc."
+    "t": 459.7,
+    "x": "Và đã muốn thắng, thì phải có lực lượng, có thời cơ. Thế là khởi nghĩa vũ trang trở thành nhiệm vụ trung tâm, đi từ khởi nghĩa từng phần, đến tổng khởi nghĩa."
+   },
+   {
+    "t": 473.5,
+    "x": "Sáu nội dung, nhưng chỉ có một gốc. Học như vậy, các bạn không cần học thuộc, vì ý này gọi ý kia."
    }
   ],
-  "cau": "4",
-  "chot": "Nhân nhượng có nguyên tắc: nhường kinh tế, ghế, thời gian, không nhường chính quyền và độc lập. Hiệp ước Hoa – Pháp 28/2/1946 là bản lề của hai giai đoạn."
+  "chot": "Sáu nội dung mọc ra từ một gốc là giải phóng dân tộc trên hết: mâu thuẫn chủ yếu, nhiệm vụ, dân tộc tự quyết, Việt Minh, nhà nước của toàn dân, khởi nghĩa vũ trang."
  },
  {
-  "ten": "Khi không thể lùi thêm",
+  "ten": "Vì sao lại là từng nước một",
   "doan": [
    {
-    "t": 585.2,
-    "x": "Hòa hoãn không phải là tin vào lòng tốt của đối phương. Ta đàm phán ở Đà Lạt, không thành. Chủ tịch Hồ Chí Minh sang Pháp, phái đoàn ta họp ở Phông-ten-nơ-blô suốt mùa hè, cũng không thành. Trước khi về, Người ký bản Tạm ước mười bốn tháng chín, nhượng thêm một ít quyền lợi kinh tế, văn hóa, để có thêm vài tháng nữa."
+    "t": 481.3,
+    "x": "Trong sáu nội dung, có một nội dung nhiều bạn chỉ chép qua, mà thật ra rất sâu. Đó là giải quyết vấn đề dân tộc trong khuôn khổ từng nước ở Đông Dương."
    },
    {
-    "t": 609.5,
-    "x": "Vài tháng thì đáng gì? Đáng lắm. Mỗi tháng là thêm thóc vào kho, thêm một lớp cán bộ, thêm một xưởng vũ khí được đưa lên chiến khu."
+    "t": 492.7,
+    "x": "Trước đó, người ta hay nói cách mạng Đông Dương, mặt trận Đông Dương. Nghe thì rộng lớn. Nhưng người Việt, người Lào, người Khơ me có lịch sử khác nhau, tiếng nói khác nhau, niềm tự hào khác nhau. Cái tên Đông Dương là do người Pháp vẽ ra trên bản đồ. Chẳng ai khóc khi nghe hai chữ Đông Dương. Nhưng người ta có thể chết cho hai chữ Việt Nam."
    },
    {
-    "t": 620.4,
-    "x": "Rồi Pháp gây hấn ở Hải Phòng, Lạng Sơn, gây đổ máu ở Hà Nội, và gửi tối hậu thư đòi ta hạ vũ khí. Đến đó, thứ bị đòi không còn là gạo hay ghế nữa. Nó là chính cái điều không thể nhường. Tối ngày mười chín tháng mười hai năm 1946, kháng chiến toàn quốc bùng nổ. Sáng hôm sau, Lời kêu gọi của Chủ tịch Hồ Chí Minh vang lên trên đài phát thanh."
+    "t": 521.7,
+    "x": "Hội nghị hiểu được sức mạnh của tình cảm ấy. Cho nên mỗi nước lập mặt trận riêng. Ở Việt Nam là Việt Nam độc lập đồng minh, gọi tắt là Việt Minh. Các bạn nghe cái tên mà xem. Không có chữ cộng sản, không có chữ công nông. Chỉ có Việt Nam, và độc lập. Một ông giáo làng, một chị tiểu thương, một người theo đạo, đều thấy mình có chỗ trong cái tên ấy."
    },
    {
-    "t": 646.8,
-    "x": "Vậy ý nghĩa của đường lối những năm ấy là gì? Các bạn viết ba ý. Một, xác định đúng kẻ thù chính, nhờ đó mới biết hòa với ai, đánh ai. Hai, gắn kháng chiến với kiến quốc, một bước lớn từ giành chính quyền sang giữ và xây chính quyền. Ba, mua được thời gian, đẩy được hai mươi vạn quân Tưởng ra khỏi miền Bắc, và bước vào kháng chiến trong tư thế đã chuẩn bị."
-   },
-   {
-    "t": 676.2,
-    "x": "Còn nếu phải nói bằng một câu. Người yếu muốn sống giữa những kẻ mạnh, thì phải biết rất rõ, điều gì mình có thể cho đi, và điều gì thì không."
+    "t": 548.3,
+    "x": "Nhưng riêng mà không tách. Ba dân tộc vẫn phải giúp nhau, vì cùng chung kẻ thù. Và sau khi độc lập, mỗi dân tộc muốn đứng riêng hay liên kết với nhau, là tùy ý họ. Tôn trọng quyền tự quyết của người khác, đó là cách xứng đáng nhất để đòi quyền tự quyết cho mình."
    }
   ],
-  "cau": "4",
-  "chot": "Ý nghĩa: đúng kẻ thù chính, gắn kháng chiến với kiến quốc, tranh thủ được thời gian quý giá."
+  "chot": "Dân tộc tự quyết: khơi đúng tình cảm dân tộc của từng nước, tôn trọng lẫn nhau, và vẫn đoàn kết chống kẻ thù chung."
  },
  {
-  "ten": "Một đất nước, hai bờ sông",
+  "ten": "Từ lán Khuổi Nặm đến quảng trường",
   "doan": [
    {
-    "t": 687.6,
-    "x": "Ta đi nhanh qua chín năm. Điện Biên Phủ, năm 1954. Hiệp định Giơ-ne-vơ. Và một dòng sông nhỏ ở Quảng Trị, tên là Bến Hải, trở thành đường chia đôi đất nước."
+    "t": 567.9,
+    "x": "Nghị quyết hay đến đâu, mà nằm trên giấy, thì cũng chỉ là giấy. Ta hãy xem bốn năm sau đó, từng chữ của Trung ương tám biến thành đời thật như thế nào."
    },
    {
-    "t": 701.5,
-    "x": "Theo hiệp định thì chỉ tạm chia hai năm, rồi tổng tuyển cử. Nhưng cuộc bầu cử ấy không bao giờ diễn ra. Ở miền Nam, Mỹ thay chân Pháp, chính quyền Ngô Đình Diệm đàn áp những người kháng chiến cũ. Hai năm thành hai mươi mốt năm. Có những người chồng ra Bắc tập kết, giơ hai ngón tay hẹn vợ hai năm nữa về, và rồi có người không bao giờ về nữa."
+    "t": 579.5,
+    "x": "Chữ mặt trận, thành các hội Cứu quốc. Nông dân cứu quốc, phụ nữ cứu quốc, thanh niên cứu quốc, cả nhi đồng cứu quốc. Đi đến đâu cũng có người của mình."
    },
    {
-    "t": 727.6,
-    "x": "Đến cuối những năm năm mươi, sức chịu đựng đã cạn. Năm 1960, phong trào Đồng khởi bùng lên từ Bến Tre, rồi lan khắp miền Nam. Còn ở miền Bắc, đất nước vừa qua chiến tranh, đang bắt tay vào xây dựng."
+    "t": 591.7,
+    "x": "Chữ vũ trang, thành đội quân. Ngày hai mươi hai tháng mười hai năm 1944, Đội Việt Nam Tuyên truyền Giải phóng quân ra đời giữa rừng, vẻn vẹn ba mươi tư người. Đó là mầm của Quân đội nhân dân."
    },
    {
-    "t": 744.1,
-    "x": "Và tháng chín năm 1960, Đại hội ba của Đảng họp ở Hà Nội, trước một câu hỏi vô cùng khó. Nếu dồn sức cho miền Nam, thì miền Bắc nghèo mãi, lấy gì mà chi viện. Nếu chỉ lo xây miền Bắc, thì bỏ đồng bào miền Nam, và chia cắt có thể thành vĩnh viễn. Bên ngoài, Liên Xô và Trung Quốc lại đang bất đồng, mỗi bên một lời khuyên."
+    "t": 608.4,
+    "x": "Chữ khởi nghĩa từng phần, thành những làng xã giành quyền làm chủ. Tháng ba năm 1945, Nhật lật đổ Pháp, Đảng ra chỉ thị Nhật Pháp bắn nhau và hành động của chúng ta. Cùng lúc ấy, nạn đói đang giết người hàng loạt. Việt Minh đưa ra một khẩu hiệu không thể trúng hơn, phá kho thóc, giải quyết nạn đói. Người dân đi theo Việt Minh không phải vì đọc nghị quyết. Họ đi theo, vì nhà mình đang đói, và có người dẫn mình đi lấy lại gạo."
    },
    {
-    "t": 765.8,
-    "x": "Các bạn sẽ chọn gì?"
+    "t": 640.3,
+    "x": "Chữ tổng khởi nghĩa, thành hai tuần tháng tám. Hà Nội ngày mười chín. Huế ngày hai mươi ba. Sài Gòn ngày hai mươi lăm. Và chữ Việt Nam Dân chủ Cộng hòa, viết ra trong lán nhỏ giữa rừng, được đọc lên trước hàng chục vạn người ở Ba Đình."
+   },
+   {
+    "t": 660.4,
+    "x": "Nối được mạch ấy, các bạn sẽ thấy vì sao nói, hội nghị này có ý nghĩa quyết định đối với thắng lợi của Cách mạng Tháng Tám."
    }
   ],
-  "cau": "5",
-  "chot": "Bối cảnh Đại hội III là một tình thế lưỡng nan: lo miền Bắc hay lo miền Nam, giữa lúc phe xã hội chủ nghĩa bất đồng."
+  "chot": "Từng nội dung của Trung ương 8 đều thành hiện thực: hội Cứu quốc, đội quân 34 người, phá kho thóc, tổng khởi nghĩa, nước Việt Nam Dân chủ Cộng hòa."
  },
  {
-  "ten": "Hậu phương và tiền tuyến",
+  "ten": "Ý nghĩa: bốn năm trước mùa thu",
   "doan": [
    {
-    "t": 768.2,
-    "x": "Đại hội ba không chọn một trong hai. Đại hội chọn cả hai, và chỉ ra rằng, hai việc ấy thật ra là một."
+    "t": 671.0,
+    "x": "Ta lại dùng mẹo cũ. Thử bỏ hội nghị này đi."
    },
    {
-    "t": 774.3,
-    "x": "Miền Bắc làm cách mạng xã hội chủ nghĩa. Miền Nam làm cách mạng dân tộc dân chủ nhân dân. Hai chiến lược khác nhau, tiến hành đồng thời, cùng nhắm một mục tiêu trước mắt, là giải phóng miền Nam, thống nhất đất nước."
+    "t": 674.2,
+    "x": "Tháng tám năm 1945, Nhật đầu hàng Đồng minh. Ở Việt Nam, Pháp thì đã bị Nhật lật đổ từ tháng ba, Nhật thì vừa thua trận, còn quân Đồng minh thì chưa kịp vào. Một khoảng trống quyền lực mở ra, và nó chỉ mở trong vài tuần."
    },
    {
-    "t": 789.8,
-    "x": "Ở đây có hai cụm từ rất hay lẫn, tôi giúp các bạn nhớ. Miền Bắc giữ vai trò quyết định nhất. Miền Nam giữ vai trò quyết định trực tiếp."
+    "t": 690.9,
+    "x": "Cơ hội như thế, có thể một trăm năm mới đến một lần. Nhưng cơ hội đến với mọi người như nhau. Vì sao có người nắm được? Vì họ đã có sẵn một mặt trận, có đội vũ trang, có khu căn cứ, có lá cờ, và có cả tên của nhà nước tương lai. Tất cả những thứ đó, được đặt nền từ tháng năm năm 1941."
    },
    {
-    "t": 801.2,
-    "x": "Vì sao lại có hai chữ quyết định? Hãy nghĩ đến một cái cây. Quả mọc ở trên cành, hái được quả là nhờ cành, đó là trực tiếp. Nhưng cành sống được là nhờ rễ. Bỏ rễ, thì cành và quả đều không còn. Miền Bắc là rễ, là căn cứ địa của cả nước. Miền Nam là cành, là nơi trực tiếp đánh đổ ách thống trị của Mỹ và tay sai."
+    "t": 717.4,
+    "x": "Vậy ý nghĩa lớn nhất của Hội nghị Trung ương tám, là có ý nghĩa quyết định đối với thắng lợi của Cách mạng Tháng Tám. Khi viết câu ấy, các bạn nhớ viết thêm vì sao, như ta vừa nói."
    },
    {
-    "t": 826.6,
-    "x": "Về con đường thống nhất, Đại hội nói, kiên trì con đường hòa bình, nhưng luôn sẵn sàng nếu đối phương gây chiến tranh. Và Đại hội không hứa hẹn dễ dàng. Cuộc đấu tranh sẽ gay go, gian khổ, lâu dài, nhưng nhất định thắng lợi. Nói trước với dân rằng sẽ rất lâu, và rất khổ, đó cũng là một cách tôn trọng dân."
+    "t": 731.9,
+    "x": "Ý nghĩa thứ hai, hội nghị hoàn chỉnh sự chuyển hướng chiến lược, đã bắt đầu từ Hội nghị Trung ương sáu, tháng mười một năm 1939. Nó khắc phục hạn chế của Luận cương, và trở về với tinh thần của Cương lĩnh đầu tiên."
    },
    {
-    "t": 850.1,
-    "x": "Với miền Bắc, Đại hội chủ trương đi lên chủ nghĩa xã hội từ một nền nông nghiệp lạc hậu, không qua giai đoạn tư bản chủ nghĩa. Lấy công nghiệp hóa làm nhiệm vụ trung tâm, và bắt đầu kế hoạch năm năm lần thứ nhất, từ 1961 đến 1965."
+    "t": 751.2,
+    "x": "Ý nghĩa thứ ba, tôi nghĩ là sâu nhất, là sự trưởng thành. Một tổ chức non trẻ thường nghĩ rằng, trung thành nghĩa là không bao giờ thay đổi. Một tổ chức trưởng thành thì phân biệt được, cái gì là đích, cái gì là đường. Đích thì giữ. Đường thì có thể đổi."
    }
   ],
-  "cau": "5",
-  "chot": "Miền Bắc quyết định nhất (rễ, hậu phương lớn). Miền Nam quyết định trực tiếp (cành, tiền tuyến lớn)."
+  "chot": "Ý nghĩa viết theo ba tầng: quyết định thắng lợi Tháng Tám, hoàn chỉnh sự chuyển hướng chiến lược, trưởng thành về tư duy."
  },
  {
-  "ten": "Ý nghĩa, và một lời nhắc cho tập sau",
+  "ten": "Mang được gì về cho hôm nay",
   "doan": [
    {
-    "t": 870.5,
-    "x": "Ta lại thử bỏ Đại hội ba ra khỏi lịch sử. Không có một miền Bắc được xác định là hậu phương, thì đường Trường Sơn nối từ đâu? Không có chủ trương tiến công ở miền Nam, thì hậu phương ấy nuôi ai? Mùa xuân năm 1975 bắt đầu từ cách phân công này."
+    "t": 773.2,
+    "x": "Nếu đề hỏi bài học, các bạn có thể viết bốn ý. Lợi ích dân tộc là trên hết. Kiên định mục tiêu, nhưng linh hoạt cách làm. Đại đoàn kết, mở rộng tới mức rộng nhất có thể. Và chuẩn bị sẵn để đón thời cơ."
    },
    {
-    "t": 891.6,
-    "x": "Viết thành ý, các bạn có ba điểm. Một, đây là sự sáng tạo hiếm có, một Đảng lãnh đạo cùng lúc hai cuộc cách mạng khác nhau, trong một đất nước tạm bị chia cắt. Hai, giương cao hai ngọn cờ độc lập dân tộc và chủ nghĩa xã hội, nhờ đó vừa kết hợp được sức mạnh trong nước, vừa tranh thủ được sự giúp đỡ của cả Liên Xô và Trung Quốc. Ba, thể hiện tinh thần độc lập tự chủ, tự mình quyết định đường đi của nước mình."
-   },
-   {
-    "t": 925.7,
-    "x": "Nhưng học sử cho thật lòng, thì phải nói cả điều này. Mô hình kinh tế mà miền Bắc xây dựng khi ấy, hợp tác hóa nhanh, kế hoạch hóa tập trung, rất hợp với việc dồn sức người sức của cho chiến tranh. Nhưng khi hòa bình trở lại, nó bộc lộ những nhược điểm lớn. Cùng một cái áo, mặc lúc ra trận thì vừa, mà mặc lúc làm ăn thì chật."
-   },
-   {
-    "t": 950.8,
-    "x": "Cái áo chật ấy, chính là câu chuyện của tập sau."
+    "t": 787.8,
+    "x": "Phần liên hệ thì đừng viết chung chung. Hãy lấy một chuyện cụ thể. Ví dụ, khi nước ta mở cửa hội nhập, có những ngành phải chịu cạnh tranh gắt gao, lợi ích ngành này khác lợi ích ngành kia. Câu hỏi đặt ra vẫn là câu hỏi năm 1941. Lợi ích nào là lợi ích chung lâu dài, và ai sẽ được hỗ trợ khi phải nhường bước? Viết được như thế, người chấm sẽ biết là bạn hiểu, chứ không phải bạn thuộc."
    }
   ],
-  "cau": "5",
-  "chot": "Ý nghĩa: sáng tạo về đường lối, giương cao hai ngọn cờ, độc lập tự chủ. Mô hình thời chiến để lại vấn đề cho thời bình."
+  "chot": "Liên hệ nên có một tình huống cụ thể, và chỉ ra nó giống câu hỏi lịch sử ở chỗ nào."
  },
  {
-  "ten": "Chốt lại tập hai",
+  "ten": "Nói thử một bài làm",
   "doan": [
    {
-    "t": 954.4,
-    "x": "Ba câu thi, một mạch nghĩ. Năm 1945, nhìn cho rõ mình có gì và thiếu gì. Năm 1946, biết cái gì có thể nhường, cái gì phải giữ. Năm 1960, biến một đất nước bị chia đôi, thành hai phần của cùng một cuộc đấu tranh."
+    "t": 821.1,
+    "x": "Tôi nói thử một bài làm, các bạn nghe cái khung nhé."
    },
    {
-    "t": 971.4,
-    "x": "Các bạn lấy giấy ra, và thử trả lời ba câu. Thứ nhất, vì sao nói khó khăn sau tháng tám năm 1945 siết vào nhau? Thứ hai, ta đã nhân nhượng những gì, và không nhân nhượng điều gì? Thứ ba, quyết định nhất với quyết định trực tiếp, khác nhau ở đâu?"
+    "t": 824.4,
+    "x": "Mở bài. Có những lúc, trung thành với mục tiêu đòi hỏi phải thay đổi con đường. Hội nghị Trung ương tám, tháng năm năm 1941, là một thời khắc như vậy."
    },
    {
-    "t": 990.8,
-    "x": "Nếu trả lời được mà không cần mở sách, thì các bạn đã sẵn sàng cho chương hai rồi."
+    "t": 837.6,
+    "x": "Bối cảnh. Thế giới, chiến tranh lan rộng, Pháp thua Đức. Đông Dương, Nhật vào, Pháp nhượng bộ, dân ta một cổ hai tròng. Trong nước, ba cuộc khởi nghĩa nổ ra, báo hiệu lòng dân đã sẵn sàng. Nguyễn Ái Quốc về nước, chủ trì hội nghị tại Pác Bó."
    },
    {
-    "t": 997.9,
-    "x": "Ở tập tới, chúng ta đến với một việc mà tôi nghĩ còn khó hơn đánh giặc. Đó là tự nhận rằng mình đã sai. Hẹn gặp lại các bạn."
+    "t": 855.7,
+    "x": "Nội dung. Bắt đầu từ gốc, mâu thuẫn chủ yếu là giữa toàn dân tộc với đế quốc phát xít Pháp, Nhật. Vì vậy, nhiệm vụ hàng đầu là giải phóng dân tộc, tạm gác khẩu hiệu ruộng đất. Vì vậy, giải quyết vấn đề dân tộc trong từng nước, lập Việt Minh. Vì vậy, sau thắng lợi lập nhà nước chung của toàn dân. Và để thắng, coi chuẩn bị khởi nghĩa vũ trang là nhiệm vụ trung tâm."
+   },
+   {
+    "t": 882.8,
+    "x": "Các bạn nghe thấy chữ vì vậy lặp lại chứ? Chính chữ ấy biến một danh sách, thành một lập luận."
+   },
+   {
+    "t": 889.9,
+    "x": "Ý nghĩa. Hoàn chỉnh sự chuyển hướng chiến lược. Khắc phục hạn chế của Luận cương, khẳng định lại tinh thần của Cương lĩnh đầu tiên. Có ý nghĩa quyết định với thắng lợi Tháng Tám."
+   },
+   {
+    "t": 905.3,
+    "x": "Kết bài. Một đảng trưởng thành, khi dám sửa chính mình trước yêu cầu sống còn của dân tộc."
    }
   ],
-  "chot": "Giữ nước là biết rõ điều gì có thể cho đi và điều gì không bao giờ."
+  "chot": "Dùng chữ “vì vậy” để nối các nội dung. Nó biến danh sách thành lập luận."
+ },
+ {
+  "ten": "Chốt lại",
+  "doan": [
+   {
+    "t": 913.5,
+    "x": "Năm 1930, những người yêu nước gom lại thành một con đường. Năm 1941, họ mở con đường ấy ra, cho cả dân tộc cùng đi."
+   },
+   {
+    "t": 924.6,
+    "x": "Mời các bạn cầm bút. Câu thứ nhất, Đảng gác lại điều gì, và để giữ điều gì? Câu thứ hai, vì sao phải giải quyết vấn đề dân tộc trong từng nước? Câu thứ ba, chữ hoàn chỉnh trong phần ý nghĩa, có nghĩa là gì?"
+   },
+   {
+    "t": 940.0,
+    "x": "Tập sau, ta đến mùa thu năm 1945. Giành được chính quyền rồi, người ta mở kho bạc ra, và thấy nó gần như trống không. Hẹn gặp lại các bạn."
+   }
+  ],
+  "chot": "1930 là gom lại. 1941 là mở ra."
  }
 ]

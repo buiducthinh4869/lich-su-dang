@@ -73,7 +73,7 @@ ul.b strong{display:block;color:var(--accent)}.y ul.b strong{color:var(--gold)}
 /* podcast */
 .td{font-size:clamp(26px,3vw,36px);margin:0 0 4px}
 .bia{display:block;border-radius:12px;border:1px solid var(--line);background:url(img/canh-sang.webp) no-repeat}[data-theme="dark"] .bia{background-image:url(img/canh-toi.webp)}
-.b1{background-size:auto 210%;background-position:11% 84%}.b2{background-size:auto 150%;background-position:33.5% 45%}.b3{background-size:auto 260%;background-position:83% 100%}.b4{background-size:auto 190%;background-position:100% 78%}.b5{background-size:auto 190%;background-position:58% 36%}
+.b1{background-size:auto 260%;background-position:0% 95.5%}.b2{background-size:auto 250%;background-position:6.5% 73.3%}.b3{background-size:auto 230%;background-position:30.5% 81.8%}.b4{background-size:auto 210%;background-position:30.4% 19.5%}.b5{background-size:auto 230%;background-position:58.4% 85.4%}.b6{background-size:auto 250%;background-position:89.2% 100%}.b7{background-size:auto 140%;background-position:60.1% 29.0%}.b8{background-size:auto 190%;background-position:100% 75.3%}.b9{background-size:auto 330%;background-position:56.7% 41.4%}.b10{background-size:auto 200%;background-position:76.0% 74.0%}.b11{background-size:auto 420%;background-position:41.1% 89.4%}.b12{background-size:cover;background-position:50.0% 96.7%}
 .taps{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
 .tap{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}.tap:hover{border-color:var(--accent)}
 .tap .bia{height:190px;border:0;border-radius:0}.tap .tx{display:block;padding:14px 18px 18px}.tap em{font-style:normal;font-size:13.5px;font-weight:600;color:var(--gold)}.tap b{display:block;font:600 22px/1.3 "Noto Serif Display",Georgia,serif;margin:2px 0 6px}.tap .tx span{color:var(--muted);font-size:14.5px;line-height:1.5;display:block}
@@ -109,8 +109,8 @@ footer{color:var(--muted);font-size:13.5px;text-align:center;padding:0 20px 34px
 <main id="main"></main>
 <footer>Tổng hợp từ đề cương môn học, có chỉnh sửa và bổ sung. Hãy đối chiếu với giáo trình khi có khác biệt.</footer>
 <div id="pl" hidden><div><b id="plT"></b><audio id="au" controls preload="none"></audio><button class="btn" id="lui">−15 giây</button><button class="btn" id="toi">+15 giây</button><label class="toc">Tốc độ <select id="tocdo"></select></label><button class="btn" id="dong" aria-label="Đóng trình phát">✕</button></div></div>
-<script src="noi-dung.js"></script>
-<script src="podcast.js"></script>
+<script src="noi-dung.js?v=12tap"></script>
+<script src="podcast.js?v=12tap"></script>
 <script>
 const $=s=>document.querySelector(s),root=document.documentElement;
 const kho={get(k,d){try{const v=localStorage.getItem("lsd."+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("lsd."+k,JSON.stringify(v))}catch(e){}}};
@@ -163,19 +163,20 @@ function veCau(){
   $("#che").onclick=()=>{st.che=!st.che;const y=scrollY;veCau();scrollTo(0,y)};
   $("#xong").onclick=()=>{st.xong=x?st.xong.filter(i=>i!==c.n):[...st.xong,c.n];kho.set("xong",st.xong);const y=scrollY;veCau();scrollTo(0,y)};
 }
-const au=$("#au");let dang=null,toc=kho.get("toc",1),vt=kho.get("vt",{});
+const au=$("#au");let dang=null,toc=kho.get("toc",1),vt=kho.get("vt2",{});
+const nhanCau=t=>t.cau.length?" · câu "+t.cau.join(", "):" · tổng kết";
 const bia=n=>`<span class="bia b${n}" aria-hidden="true"></span>`,phut=t=>t.file?Math.round(t.giay/60)+" phút":"Sắp có";
 const nutNghe=t=>`<button class="btn chinh" data-nghe="${t.n}">${vt[t.n]>5?"Nghe tiếp từ "+gio(vt[t.n]):"Nghe tập này"}</button>`;
 function veDs(){
-  $("#main").innerHTML=`<h2 class="td">Podcast ôn thi</h2><p class="de">Năm tập, giảng lại 11 câu theo mạch ý nghĩa. Chọn một tập để mở trang riêng của nó.</p>
-  <div class="taps">${TAP.map(t=>`<a class="tap" href="#tap-${t.n}">${bia(t.n)}<span class="tx"><em>Tập ${t.n} · câu ${t.cau.join(", ")} · ${phut(t)}</em><b>${t.ten}</b><span>${t.hoi}</span></span></a>`).join("")}</div>`;
+  $("#main").innerHTML=`<h2 class="td">Podcast ôn thi</h2><p class="de">Mỗi câu thi một tập, thêm một tập tổng kết. Chọn một tập để mở trang riêng của nó.</p>
+  <div class="taps">${TAP.map(t=>`<a class="tap" href="#tap-${t.n}">${bia(t.n)}<span class="tx"><em>Tập ${t.n}${nhanCau(t)} · ${phut(t)}</em><b>${t.ten}</b><span>${t.hoi}</span></span></a>`).join("")}</div>`;
 }
 const thanhTap=(t)=>`<div class="tabtap" role="navigation" aria-label="Chọn tập"><a href="#podcast">Tất cả</a>${TAP.map(x=>`<a href="#tap-${x.n}" ${x.n===t.n?'class="on" aria-current="page"':""}>Tập ${x.n}</a>`).join("")}</div>`;
 function veTap(){
   const t=TAP.find(x=>x.n===st.p)||TAP[0];
-  $("#main").innerHTML=`${thanhTap(t)}<header class="dau">${bia(t.n)}<div><span class="nam">Tập ${t.n} · câu ${t.cau.join(", ")} · ${phut(t)}</span><h2>${t.ten}</h2><p class="de">${t.hoi}</p>
+  $("#main").innerHTML=`${thanhTap(t)}<header class="dau">${bia(t.n)}<div><span class="nam">Tập ${t.n}${nhanCau(t)} · ${phut(t)}</span><h2>${t.ten}</h2><p class="de">${t.hoi}</p>
   ${t.file?`<div class="row">${nutNghe(t)}<a class="btn" href="#loi-${t.n}">Đọc bản lời</a><a class="btn" href="${t.file}" download>Tải về</a></div>`:""}</div></header>
-  ${t.phan?`<div class="haicot"><section><h3 class="s">Tập này nói gì</h3>${t.tomtat.map(x=>`<p>${x}</p>`).join("")}<h3 class="s">Ôn cùng các câu</h3><div class="row">${t.cau.map(n=>`<button class="btn" data-c="${n}">Câu ${n}. ${CAU[n-1].ten}</button>`).join("")}</div></section>
+  ${t.phan?`<div class="haicot"><section><h3 class="s">Tập này nói gì</h3>${t.tomtat.map(x=>`<p>${x}</p>`).join("")}${t.cau.length?`<h3 class="s">Xem nội dung chính</h3><div class="row">${t.cau.map(n=>`<button class="btn" data-c="${n}">Câu ${n}. ${CAU[n-1].ten}</button>`).join("")}</div>`:""}</section>
   <section><h3 class="s">${t.phan.length} phần trong tập</h3><div class="muc">${t.phan.map(p=>`<button data-s="${p.t}"><i>${gio(p.t)}</i><span><b>${p.ten}</b>${p.chot?`<small>${p.chot}</small>`:""}</span></button>`).join("")}</div></section></div>`
   :`<section class="k"><h3>Tập này chưa thu</h3><p style="margin:0 0 12px">Trong lúc chờ, bạn ôn phần nội dung của các câu trong tập.</p><div class="row" style="margin:0">${t.cau.map(n=>`<button class="btn" data-c="${n}">Câu ${n}. ${CAU[n-1].ten}</button>`).join("")}</div></section>`}`;
 }
@@ -191,18 +192,18 @@ async function veLoi(){
 function phat(n,s){const t=TAP.find(x=>x.n===n);if(!t||!t.file)return;
   const chay=()=>{au.currentTime=s;au.playbackRate=toc;au.play().catch(()=>{})};
   $("#pl").hidden=false;document.body.classList.add("nghe");$("#plT").textContent=`Tập ${n}. ${t.ten}`;
-  if(dang!==n){dang=n;au.src=t.file;au.addEventListener("loadedmetadata",chay,{once:true});au.load()}else chay()}
+  if(dang!==n){dang=n;au.src=t.file+"?v="+Math.round(t.giay);au.addEventListener("loadedmetadata",chay,{once:true});au.load()}else chay()}
 let luu=0;
-au.ontimeupdate=()=>{if(Math.abs(au.currentTime-luu)>4){luu=au.currentTime;vt[dang]=Math.floor(luu);kho.set("vt",vt)}
+au.ontimeupdate=()=>{if(Math.abs(au.currentTime-luu)>4){luu=au.currentTime;vt[dang]=Math.floor(luu);kho.set("vt2",vt)}
   if(st.t!=="pc"||st.p!==dang)return;let q=null;const ds=document.querySelectorAll(".phan p,.muc button");ds.forEach(p=>{if(+p.dataset.s<=au.currentTime+.05)q=p});
   ds.forEach(p=>p.classList.toggle("doc",p===q))};
-au.onended=()=>{delete vt[dang];kho.set("vt",vt)};
+au.onended=()=>{delete vt[dang];kho.set("vt2",vt)};
 $("#lui").onclick=()=>au.currentTime=Math.max(0,au.currentTime-15);$("#toi").onclick=()=>au.currentTime+=15;
 const TOC=[.75,.9,1,1.1,1.25,1.5,1.75,2];if(!TOC.includes(toc))toc=1;
 $("#tocdo").innerHTML=TOC.map(v=>`<option value="${v}" ${v===toc?"selected":""}>${String(v).replace(".",",")}×</option>`).join("");
 $("#tocdo").onchange=e=>{toc=+e.target.value;kho.set("toc",toc);au.playbackRate=toc};au.preservesPitch=true;
 $("#dong").onclick=()=>{au.pause();$("#pl").hidden=true;document.body.classList.remove("nghe")};
-function ve(){document.body.classList.toggle("gon",st.t==="pc"&&st.v!=="ds");document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===st.t));st.t==="nd"?veCau():st.v==="tap"?veTap():st.v==="loi"?veLoi():veDs()}
+function ve(){requestAnimationFrame(()=>{const k=$(".tabtap"),a=k&&k.querySelector(".on");if(a)k.scrollLeft=a.offsetLeft-k.offsetLeft-k.clientWidth/2+a.clientWidth/2});document.body.classList.toggle("gon",st.t==="pc"&&st.v!=="ds");document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===st.t));st.t==="nd"?veCau():st.v==="tap"?veTap():st.v==="loi"?veLoi():veDs()}
 function di(h){if(location.hash===h)doc();else location.hash=h}
 const moCau=n=>di("#cau-"+n),moTap=n=>di("#tap-"+n);
 function doc(){const m=location.hash.match(/^#(cau|tap|loi)-(\d+)$/);

@@ -1,262 +1,300 @@
 [
  {
-  "ten": "Khỏi ốm chưa phải là khỏe",
+  "ten": "Cho đi cái gì, giữ cái gì",
   "doan": [
    {
     "t": 0.4,
-    "x": "Chào các bạn. Ở tập ba, ta để lại một đất nước vừa qua cơn nguy kịch. Đã có gạo ăn, đã có gạo bán. Lạm phát đã xuống. Người ta bắt đầu thở được."
+    "x": "Chào các bạn. Tập này là câu bốn, chủ trương xây dựng và bảo vệ chính quyền cách mạng, những năm 1945, 1946."
    },
    {
-    "t": 13.9,
-    "x": "Nhưng các bạn cứ nghĩ đến một người mới ra viện. Anh ta hết sốt, ngồi dậy được, ăn được bát cháo. Anh ta khỏi ốm, nhưng chưa khỏe. Muốn khỏe, anh ta phải tập đi, tập chạy, phải làm những việc khác hẳn những việc đã làm trong bệnh viện."
+    "t": 10.1,
+    "x": "Tập trước, ta đã nhìn rõ tình thế. Đói, dốt, kho rỗng, bốn đội quân nước ngoài, và không một nước nào công nhận. Bây giờ là phần khó, làm gì đây?"
    },
    {
-    "t": 32.9,
-    "x": "Tập này hỏi đúng câu ấy. Từ đủ ăn đến giàu lên, thì đi bằng cách nào? Và quan trọng hơn, ai sẽ là người làm cho đất nước giàu lên?"
-   },
-   {
-    "t": 43.0,
-    "x": "Ta có hai câu thi. Câu tám, quan điểm công nghiệp hóa của Đại hội tám, năm 1996. Và câu mười một, quan điểm về kinh tế tư nhân, năm 2017. Hai câu cách nhau hai mươi mốt năm, nhưng tôi xếp chúng cạnh nhau, vì chúng trả lời cùng một câu hỏi."
+    "t": 21.2,
+    "x": "Tôi muốn các bạn mang theo một câu hỏi suốt tập này. Khi trong tay có rất ít, thì nên giữ cái gì, và chịu mất cái gì? Người không biết trả lời câu ấy, thì hoặc là liều lĩnh mà mất hết, hoặc là nhân nhượng mãi rồi cũng mất hết."
    }
   ],
-  "chot": "Câu 8 và câu 11 cùng trả lời một câu hỏi: ai là người làm cho đất nước giàu lên."
+  "chot": "Chìa khóa của câu 4: phân biệt điều có thể nhường với điều không thể nhường."
  },
  {
-  "ten": "Mười năm nhìn lại",
+  "ten": "Văn kiện của một cái đầu lạnh",
   "doan": [
    {
-    "t": 62.7,
-    "x": "Năm 1996. Mười năm sau Đổi mới, hãy xem đất nước đã đi được đến đâu."
+    "t": 37.7,
+    "x": "Ngày hai mươi lăm tháng mười một năm 1945, Ban Chấp hành Trung ương ra Chỉ thị Kháng chiến – Kiến quốc. Trong tình thế rối bời như vậy, điều đáng quý nhất là một cái đầu lạnh. Chỉ thị ấy chính là một cái đầu lạnh viết ra giấy."
    },
    {
-    "t": 70.4,
-    "x": "Kinh tế ra khỏi khủng hoảng. Thế bao vây cấm vận bị phá. Chỉ riêng năm 1995, ta bình thường hóa quan hệ với Mỹ, và gia nhập ASEAN. Mới hai mươi năm trước, chuyện ấy còn khó tưởng tượng nổi."
+    "t": 54.4,
+    "x": "Nó trả lời lần lượt bốn câu hỏi. Cuộc cách mạng này là gì? Vẫn là cách mạng dân tộc giải phóng. Nghĩa là, chưa vội nói chuyện đi lên chủ nghĩa xã hội, vì độc lập còn chưa chắc. Khẩu hiệu là dân tộc trên hết, tổ quốc trên hết."
    },
    {
-    "t": 86.9,
-    "x": "Khi người ta vừa qua khỏi khó khăn, có một cám dỗ rất tự nhiên, là hài lòng. Đủ ăn rồi, yên ổn rồi, thôi cứ thế mà sống. Nhưng Đại hội tám nhìn ra xung quanh, và thấy một điều đáng lo. Mình có tiến, nhưng người ta tiến nhanh hơn. Các nước láng giềng, từng có lúc ngang mình, giờ đã xây xong nhà máy, đường cao tốc, đã bán hàng ra khắp thế giới."
+    "t": 70.3,
+    "x": "Kẻ thù chính là ai? Là thực dân Pháp xâm lược. Các bạn nhớ lại tập trước nhé. Không phải đội quân đông nhất, mà là đội quân muốn ở lại."
    },
    {
-    "t": 113.5,
-    "x": "Cho nên trong bốn nguy cơ được nêu ra, nguy cơ đứng đầu là tụt hậu xa hơn về kinh tế. Rồi mới đến chệch hướng xã hội chủ nghĩa, quan liêu tham nhũng, và diễn biến hòa bình."
+    "t": 81.3,
+    "x": "Phải làm gì? Bốn việc. Củng cố chính quyền, chống thực dân Pháp, bài trừ nội phản, và cải thiện đời sống nhân dân."
    },
    {
-    "t": 127.0,
-    "x": "Các bạn dừng lại ở chữ tụt hậu. Nó không có tiếng súng. Nó không đến trong một ngày. Nhưng một nước tụt hậu đủ lâu, thì tiếng nói nhỏ đi, người giỏi bỏ đi, và độc lập, dù vẫn còn trên giấy, cũng mỏng dần. Từ góc ấy, công nghiệp hóa chính là tiếp tục việc giữ nước, bằng một cách khác."
+    "t": 89.6,
+    "x": "Và đối xử với từng bên thế nào? Với quân Tưởng thì Hoa Việt thân thiện. Với Pháp thì độc lập về chính trị, nhân nhượng về kinh tế. Các bạn cẩn thận chỗ này, nhiều đề cương chép nhầm câu thứ hai là nói với quân Anh."
+   },
+   {
+    "t": 106.7,
+    "x": "Cái hay của chỉ thị, là nó không hứa hẹn điều gì to tát. Nó chỉ làm một việc, sắp xếp. Việc nào trước, việc nào sau, ai là thù chính, ai là thù phụ. Khi mọi thứ cùng cháy, người biết sắp xếp là người cứu được nhà."
    }
   ],
-  "cau": "8",
-  "chot": "Bối cảnh 1996 có hai vế: đã ra khỏi khủng hoảng, nhưng đứng trước nguy cơ tụt hậu. Công nghiệp hóa là cách giữ độc lập trong thời bình."
+  "chot": "Chỉ thị 25/11/1945 trả lời bốn câu: tính chất cách mạng, kẻ thù chính, bốn nhiệm vụ, sách lược với từng đối phương."
  },
  {
-  "ten": "Bài học từ những nhà máy im tiếng",
+  "ten": "Việc đầu tiên là cơm và chữ",
   "doan": [
    {
-    "t": 149.5,
-    "x": "Nhưng công nghiệp hóa đâu phải chuyện mới. Từ Đại hội ba, năm 1960, ta đã nói đến rồi. Vậy lần trước vướng ở đâu?"
+    "t": 123.8,
+    "x": "Bây giờ, hãy xem chính quyền bắt tay vào việc thế nào. Ngày mùng ba tháng chín, một ngày sau lễ độc lập, Chính phủ họp phiên đầu. Và các bạn để ý, việc được nêu lên trước hết không phải là súng đạn. Mà là cứu đói, rồi diệt dốt."
    },
    {
-    "t": 160.2,
-    "x": "Hãy hình dung một nhà máy thời ấy. Nó được xây rất to, máy móc do nước bạn giúp. Nhưng nguyên liệu thì thiếu, điện thì chập chờn, sản phẩm làm ra không biết có ai cần không, vì làm theo chỉ tiêu, không theo người mua. Ông giám đốc không lo lỗ, vì lỗ thì Nhà nước bù. Người thợ không lo bỏ dở, vì làm bao nhiêu thì lương cũng thế. Nhà máy ấy có tường, có mái, có cả băng khẩu hiệu. Chỉ thiếu một thứ, là lý do để làm cho tốt."
+    "t": 139.9,
+    "x": "Ngày hai mươi lăm tháng mười một, Trung ương ra Chỉ thị Kháng chiến – Kiến quốc. Đây là văn kiện trung tâm của câu bốn. Tên của nó đã nói hết. Kháng chiến là giữ nước. Kiến quốc là dựng nước. Hai việc làm cùng lúc, vì thiếu việc này thì việc kia không đứng được."
    },
    {
-    "t": 191.4,
-    "x": "Khi hiểu hình ảnh ấy, các bạn sẽ thấy, sáu quan điểm của Đại hội tám không phải sáu câu nói hay. Mỗi quan điểm là lời đáp cho một cái sai cũ."
+    "t": 160.5,
+    "x": "Chống đói thì làm thế nào? Nhà nào cũng có một cái hũ. Trước khi nấu cơm, bốc ra một nắm gạo, bỏ vào hũ, để dành cho người đói hơn mình. Một nắm gạo thì nhỏ. Nhưng khi triệu nhà cùng làm, nó vừa cứu người, vừa làm một việc khác lớn hơn. Nó dạy cho một dân tộc cảm giác rằng, chúng ta thuộc về nhau. Rồi tăng gia sản xuất, bỏ các thứ thuế vô lý, giảm tô, chia ruộng của đế quốc và Việt gian. Đầu năm 1946, nạn đói cơ bản được đẩy lùi."
    },
    {
-    "t": 200.8,
-    "x": "Trước thì khép kín, dựa vào viện trợ. Trước thì một mình Nhà nước làm. Trước thì quý máy hơn quý người. Trước thì to mới là oai. Trước thì làm mà không tính lãi lỗ. Ta đi từng cái một nhé."
+    "t": 194.3,
+    "x": "Chống dốt thì có Bình dân học vụ. Tối đến, sau một ngày làm lụng, ông bà, cha mẹ, con cái cùng ngồi đánh vần bên ngọn đèn dầu. Đến cuối năm 1946, hơn hai triệu rưỡi người biết đọc, biết viết."
+   },
+   {
+    "t": 207.7,
+    "x": "Viết đến đây trong bài thi, các bạn thêm cho tôi một câu. Chính quyền chứng minh rằng nó là của dân, không phải bằng lời hứa, mà bằng cơm và bằng chữ. Cho nên khi cần, dân mới đứng ra giữ nó."
    }
   ],
-  "cau": "8",
-  "chot": "Cách học sáu quan điểm: mỗi quan điểm là câu trả lời cho một sai lầm của công nghiệp hóa thời trước Đổi mới."
+  "chot": "Kháng chiến và kiến quốc là hai mặt của một việc: lo được đời sống cho dân thì dân mới bảo vệ chính quyền."
  },
  {
-  "ten": "Sáu quan điểm, sáu lời đáp",
+  "ten": "Nhẫn cưới trong hòm quyên góp",
   "doan": [
    {
-    "t": 218.3,
-    "x": "Quan điểm một. Giữ vững độc lập, tự chủ, đi đôi với mở rộng hợp tác quốc tế. Trong nước là chính, và tranh thủ tối đa bên ngoài. Nghĩa là, mở cửa nhà ra, nhưng vẫn phải là chủ nhà. Khép cửa thì nghèo. Mở cửa mà không có gì trong tay, thì thành người làm thuê ngay trong nhà mình."
+    "t": 222.0,
+    "x": "Tôi muốn dừng lại ở Tuần lễ vàng, tháng chín năm 1945, vì nó nói lên nhiều điều."
    },
    {
-    "t": 240.0,
-    "x": "Quan điểm hai. Công nghiệp hóa là sự nghiệp của toàn dân, của mọi thành phần kinh tế, trong đó kinh tế nhà nước là chủ đạo. Các bạn khoanh tròn quan điểm này giúp tôi, vì nó là cây cầu dẫn sang câu mười một. Trước kia, Nhà nước làm, dân làm theo. Bây giờ, xưởng mộc của anh thợ, công ty may của chị chủ, đều là người làm công nghiệp hóa."
+    "t": 228.5,
+    "x": "Chính phủ không có tiền, và kêu gọi dân góp. Người giàu góp vàng thoi. Có gia đình thương nhân góp hàng nghìn lạng vàng. Còn người nghèo góp gì? Có người tháo chiếc nhẫn cưới. Có cụ già mang đến đôi hoa tai dành dụm cả đời. Chỉ trong thời gian ngắn, cả nước góp được khoảng ba trăm bảy mươi cân vàng, và hai mươi triệu đồng cho Quỹ Độc lập."
    },
    {
-    "t": 265.1,
-    "x": "Quan điểm ba. Lấy việc phát huy nguồn lực con người làm yếu tố cơ bản, cho sự phát triển nhanh và bền vững. Máy thì mua được. Nhưng người biết dùng máy, biết sửa máy, rồi một ngày kia biết làm ra cái máy tốt hơn, thì không mua được. Phải dạy, phải nuôi, phải đợi. Cho nên trường học cũng là một phần của công nghiệp hóa."
+    "t": 255.3,
+    "x": "Thử nghĩ xem, tám mươi năm trước đó, người dân cũng nộp thuế, mà nộp trong oán hận, có khi phải bán con để nộp. Bây giờ không ai bắt, mà họ tự tháo nhẫn. Cùng là đưa tiền cho chính quyền, mà khác nhau một trời một vực. Khác ở chỗ, lần này họ tin rằng, chính quyền ấy là của mình."
    },
    {
-    "t": 289.8,
-    "x": "Quan điểm bốn. Khoa học và công nghệ là động lực. Kết hợp công nghệ truyền thống với công nghệ hiện đại, và tranh thủ đi nhanh vào hiện đại, ở những khâu quyết định. Các bạn để ý chữ những khâu quyết định. Một nước nghèo không thể hiện đại mọi thứ cùng lúc. Cái khôn là biết chọn chỗ nào để đi tắt."
-   },
-   {
-    "t": 312.0,
-    "x": "Quan điểm năm. Lấy hiệu quả kinh tế làm tiêu chuẩn cơ bản, để chọn phương án, chọn dự án, chọn công nghệ. Đây là lời đáp cho những nhà máy im tiếng. Từ nay, trước khi xây, phải hỏi, nó có ích không, có đáng đồng tiền không. Ưu tiên quy mô vừa và nhỏ, thu hồi vốn nhanh, và chỉ làm công trình lớn khi thật sự cần."
-   },
-   {
-    "t": 335.0,
-    "x": "Quan điểm sáu. Kết hợp kinh tế với quốc phòng, an ninh. Có giàu thì mới giữ được nước. Có yên thì mới làm giàu được. Với một dân tộc đã mất quá nhiều năm cho chiến tranh, câu này không phải lý thuyết."
-   },
-   {
-    "t": 350.2,
-    "x": "Gọn lại, các bạn nhớ sáu chữ. Tự chủ. Toàn dân. Con người. Khoa học. Hiệu quả. Giữ nước."
+    "t": 276.5,
+    "x": "Các bạn học kinh tế thì hiểu, nguồn lực quý nhất của một nhà nước là lòng tin. Có lòng tin, thì thuế thu được, tiền in ra có người tiêu, lời kêu gọi có người nghe. Tháng mười một năm 1946, đồng bạc Việt Nam được lưu hành trong cả nước. Tờ giấy bạc ấy in xấu, giấy kém. Nhưng dân vẫn nhận, và gọi nó bằng cái tên rất thương, đồng bạc Cụ Hồ."
    }
   ],
-  "cau": "8",
-  "chot": "Sáu chữ khóa: tự chủ, toàn dân, con người, khoa học, hiệu quả, giữ nước."
+  "chot": "Tuần lễ vàng và đồng bạc Cụ Hồ cho thấy lòng tin của dân là nguồn lực lớn nhất của chính quyền mới."
  },
  {
-  "ten": "Ý nghĩa: từ xây nhà máy đến xây năng lực",
+  "ten": "Lá phiếu đầu tiên",
   "doan": [
    {
-    "t": 359.4,
-    "x": "Vậy ý nghĩa của sáu quan điểm ấy là gì?"
+    "t": 304.5,
+    "x": "Còn một việc nữa, mà ý nghĩa của nó sâu hơn nhiều người nghĩ. Đó là bầu cử."
    },
    {
-    "t": 361.7,
-    "x": "Thứ nhất, nó đánh dấu việc đất nước bước sang một chặng mới, chặng đẩy mạnh công nghiệp hóa, hiện đại hóa. Thứ hai, nó thay đổi chính cách hiểu về công nghiệp hóa. Trước đây, người ta đếm nhà máy. Bây giờ, người ta hỏi về năng lực của cả một dân tộc. Thứ ba, nó đặt con người vào trung tâm, vừa là mục đích, vừa là động lực."
+    "t": 310.2,
+    "x": "Giữa lúc miền Nam đang đánh nhau, kho bạc trống không, người ta vẫn quyết tổ chức Tổng tuyển cử. Ngày mùng sáu tháng một năm 1946, người dân đủ mười tám tuổi, không phân biệt gái trai, giàu nghèo, đi bỏ phiếu. Hơn tám mươi chín phần trăm cử tri tham gia. Ở Nam Bộ, có nơi đi bầu dưới làn bom đạn, có cán bộ đã hy sinh để giữ hòm phiếu."
    },
    {
-    "t": 388.3,
-    "x": "Và đã là người học thật, thì ta nhìn cả phần chưa trọn. Mục tiêu đặt ra khi ấy, là đến năm 2020, nước ta cơ bản trở thành một nước công nghiệp. Mục tiêu ấy đã không đạt được đúng hẹn. Ta xuất khẩu rất nhiều, nhưng không ít phần giá trị nằm trong tay doanh nghiệp nước ngoài. Ta lắp ráp giỏi, nhưng tự thiết kế thì còn ít."
+    "t": 337.4,
+    "x": "Vì sao phải làm gấp, làm ngay lúc khó nhất?"
    },
    {
-    "t": 414.2,
-    "x": "Điều đó có làm sáu quan điểm mất giá trị không? Tôi nghĩ là không. Nó cho thấy hai quan điểm khó nhất, con người và khoa học, là hai quan điểm cần nhiều thời gian nhất. Nhà máy thì xây ba năm. Còn một thế hệ kỹ sư giỏi, thì mất hai mươi năm."
+    "t": 339.9,
+    "x": "Vì một chính quyền do cách mạng dựng lên, người ngoài có thể nói, đó chỉ là một nhóm người tự xưng. Còn một chính quyền do dân bầu ra, thì có tư cách để nói chuyện với bất kỳ nước nào. Lá phiếu hôm ấy biến khí thế của mùa thu, thành nền tảng pháp lý của một nhà nước."
+   },
+   {
+    "t": 359.6,
+    "x": "Ba trăm ba mươi ba đại biểu được bầu. Ngày mùng hai tháng ba, Quốc hội họp phiên đầu, lập Chính phủ chính thức. Ngày mùng chín tháng mười một, bản Hiến pháp đầu tiên được thông qua. Từ lúc ấy, nước Việt Nam mới không chỉ có lá cờ và bài hát. Nó có luật gốc của mình."
    }
   ],
-  "cau": "8",
-  "chot": "Ý nghĩa: chuyển chặng phát triển, đổi cách hiểu về công nghiệp hóa, đặt con người vào trung tâm. Khi liên hệ, nêu cả mục tiêu 2020 chưa đạt."
+  "chot": "Tổng tuyển cử và Hiến pháp 1946 tạo nền tảng pháp lý, khiến chính quyền thành nhà nước do dân bầu ra."
  },
  {
-  "ten": "Người bán hàng phải nhìn trước ngó sau",
+  "ten": "Nhân nhượng để giữ cái không thể mất",
   "doan": [
    {
-    "t": 431.1,
-    "x": "Bây giờ ta đi qua cây cầu, từ quan điểm hai, sang câu mười một. Toàn dân làm công nghiệp hóa. Nhưng người dân làm ăn, trong con mắt xã hội, đã từng là ai?"
+    "t": 381.0,
+    "x": "Giờ ta đến phần căng thẳng nhất, cũng là phần hay bị nhớ nhầm nhất. Đối ngoại."
    },
    {
-    "t": 443.0,
-    "x": "Hãy hình dung một người phụ nữ bán hàng ở Hà Nội, đầu những năm tám mươi. Chị có khiếu buôn bán, biết ai cần gì, biết lấy hàng ở đâu. Nhưng chị phải nhìn trước ngó sau. Người ta gọi chị là con buôn, là phe phẩy. Con chị đi khai lý lịch, đến mục nghề nghiệp của mẹ thì ngập ngừng."
+    "t": 386.2,
+    "x": "Trước mặt là nhiều đội quân. Nếu đánh tất cả, thì chắc chắn thua. Vậy câu hỏi không phải là đánh hay không đánh, mà là, ai mới là kẻ nguy hiểm nhất?"
    },
    {
-    "t": 464.6,
-    "x": "Chị có làm gì xấu không? Chị nối người có hàng với người cần hàng. Ngày nay, ta gọi việc ấy là thương mại, là dịch vụ, là khởi nghiệp. Cùng một việc, chỉ khác ở cách xã hội gọi tên."
+    "t": 396.7,
+    "x": "Chỉ thị trả lời rất rõ. Kẻ thù chính là thực dân Pháp. Quân Tưởng thì tham, thì quấy phá, nhưng trước sau họ sẽ phải rút về, vì nội chiến bên nước họ. Còn Pháp thì muốn ở lại làm chủ. Một bên đến để lấy của. Một bên đến để lấy nước."
    },
    {
-    "t": 478.5,
-    "x": "Tôi kể chuyện này, vì câu mười một, xét cho kỹ, không phải chỉ là câu chuyện kinh tế. Nó là câu chuyện về sự thừa nhận. Một người làm ăn lương thiện, có được đứng thẳng lưng hay không?"
+    "t": 414.8,
+    "x": "Cho nên bước thứ nhất, hòa với Tưởng, để đánh Pháp ở miền Nam. Khẩu hiệu là Hoa – Việt thân thiện. Ta cung cấp lương thực cho họ, trong khi dân mình còn đói. Ta nhận tiền mất giá của họ. Ta nhường bảy mươi ghế trong Quốc hội cho các đảng thân Tưởng. Và tháng mười một năm 1945, Đảng tuyên bố tự giải tán, thật ra là rút vào hoạt động bí mật, để đối phương không còn cớ gây sự."
+   },
+   {
+    "t": 445.8,
+    "x": "Các bạn thử nghĩ xem, những người trong cuộc thấy thế nào? Chắc là đau. Nhưng hãy nhìn kỹ, họ nhường những gì. Gạo, tiền, ghế, cái tên. Và họ không nhường gì? Chính quyền."
+   },
+   {
+    "t": 458.8,
+    "x": "Rồi tình thế đổi. Ngày hai mươi tám tháng hai năm 1946, ở Trùng Khánh, Pháp và Tưởng ký với nhau một hiệp ước. Pháp được ra Bắc thay quân Tưởng. Hai nước lớn mua bán với nhau, trên lưng nước thứ ba. Nhiều đề cương quên mất mốc này, mà thiếu nó thì không hiểu được bước tiếp theo."
+   },
+   {
+    "t": 483.2,
+    "x": "Lúc này chỉ còn hai cách. Một là đánh Pháp ngay, khi quân Tưởng còn ở đó, nghĩa là có thể phải đánh cả hai. Hai là bắt tay tạm với Pháp, để đẩy quân Tưởng về nước. Ta chọn cách hai. Ngày mùng sáu tháng ba, Hiệp định Sơ bộ được ký. Mười lăm nghìn quân Pháp được ra Bắc, có thời hạn. Đổi lại, hai mươi vạn quân Tưởng phải đi."
+   },
+   {
+    "t": 510.0,
+    "x": "Hòa với Tưởng để đánh Pháp. Rồi hòa với Pháp để đuổi Tưởng. Nhìn bên ngoài thì như đổi ý. Nhìn bên trong thì chỉ có một ý, không bao giờ để mình phải đánh hai kẻ thù cùng lúc."
    }
   ],
-  "cau": "11",
-  "chot": "Gốc của câu 11 là thay đổi cách xã hội nhìn người dân làm ăn, từ dè chừng đến thừa nhận và trân trọng."
+  "chot": "Nhân nhượng có nguyên tắc: nhường kinh tế, ghế, thời gian, không nhường chính quyền và độc lập. Hiệp ước Hoa – Pháp 28/2/1946 là bản lề của hai giai đoạn."
  },
  {
-  "ten": "Ba mươi năm đổi một cách gọi",
+  "ten": "Đọc kỹ một bản hiệp định",
   "doan": [
    {
-    "t": 494.4,
-    "x": "Sự thừa nhận ấy đến từng bậc, chậm rãi, và các bạn nên nhớ các bậc này, vì nó làm bài viết có chiều sâu lịch sử."
+    "t": 525.3,
+    "x": "Ta đọc kỹ Hiệp định Sơ bộ, vì đây là chỗ thể hiện rõ nhất nghệ thuật nhân nhượng có nguyên tắc."
    },
    {
-    "t": 503.8,
-    "x": "Trước năm 1986, kinh tế tư nhân là đối tượng phải cải tạo. Đại hội sáu thừa nhận nền kinh tế nhiều thành phần, tư nhân được tồn tại. Đầu những năm chín mươi, có luật về công ty và doanh nghiệp tư nhân. Năm 1999, Luật Doanh nghiệp ra đời với một tinh thần rất đẹp. Người dân được kinh doanh những gì pháp luật không cấm, chứ không phải chờ được cho phép thì mới dám làm."
+    "t": 533.1,
+    "x": "Pháp công nhận Việt Nam là một quốc gia tự do, có chính phủ riêng, nghị viện riêng, quân đội riêng, tài chính riêng, nằm trong khối Liên hiệp Pháp. Ta đồng ý cho mười lăm nghìn quân Pháp ra miền Bắc thay quân Tưởng, và rút dần trong năm năm. Hai bên ngừng bắn ở miền Nam, để mở đàm phán chính thức."
    },
    {
-    "t": 536.0,
-    "x": "Năm 2006, Đại hội mười coi kinh tế tư nhân là một trong những động lực của nền kinh tế. Và năm 2017, Hội nghị Trung ương năm, khóa mười hai, ra Nghị quyết số mười, chuyên về phát triển kinh tế tư nhân, trở thành một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa."
+    "t": 554.0,
+    "x": "Ta muốn chữ độc lập. Pháp không chịu. Cuối cùng là chữ tự do. Một chữ thôi, mà giằng co rất lâu. Nhìn vào đó, người ta có thể nói, thế là ta đã lùi."
    },
    {
-    "t": 561.2,
-    "x": "Từ cải tạo, đến cho phép, đến động lực, đến động lực quan trọng. Ba mươi năm, đổi một cách gọi. Mỗi chữ thay đổi trong nghị quyết, là hàng triệu người dễ thở hơn một chút."
+    "t": 566.0,
+    "x": "Nhưng hãy nhìn xem ta được gì. Lần đầu tiên, một nước lớn phải đặt bút ký với chính phủ do Hồ Chí Minh đứng đầu, thừa nhận ta có chính phủ, có quân đội, có tài chính. Một thuộc địa thì không có những thứ ấy. Về danh nghĩa, ta nhận chữ tự do. Về thực chất, ta giữ gần như đủ ruột của chữ độc lập. Và hai mươi vạn quân Tưởng phải cuốn gói."
+   },
+   {
+    "t": 594.8,
+    "x": "Khi ấy, trong dân cũng có người phẫn nộ, có người ngờ vực. Để Pháp quay lại mà không đánh ư? Chủ tịch Hồ Chí Minh đã ra trước đồng bào Hà Nội, giải thích vì sao phải hòa, và lấy chính danh dự cả đời mình ra bảo đảm, rằng ông không bao giờ bán nước. Các bạn hình dung, để nói với một dân tộc đang sôi máu rằng, hãy nhịn, thì cần nhiều can đảm hơn là hô đánh."
+   },
+   {
+    "t": 621.4,
+    "x": "Ba ngày sau, Trung ương ra chỉ thị Hòa để tiến. Chữ để ấy quan trọng lắm. Hòa không phải là đích. Hòa là phương tiện."
    }
   ],
-  "cau": "11",
-  "chot": "Các bậc thang: đối tượng cải tạo, được thừa nhận (1986), một trong những động lực (2006), một động lực quan trọng (2017)."
+  "chot": "Hiệp định Sơ bộ 6/3/1946: nhận chữ “tự do”, giữ được chính phủ, nghị viện, quân đội, tài chính riêng. Hòa để tiến, hòa là phương tiện."
  },
  {
-  "ten": "Nghị quyết nói gì",
+  "ten": "Khi không thể lùi thêm",
   "doan": [
    {
-    "t": 576.6,
-    "x": "Vì sao năm 2017 lại cần một nghị quyết riêng?"
+    "t": 631.1,
+    "x": "Hòa hoãn không phải là tin vào lòng tốt của đối phương. Ta đàm phán ở Đà Lạt, không thành. Chủ tịch Hồ Chí Minh sang Pháp, phái đoàn ta họp ở Phông-ten-nơ-blô suốt mùa hè, cũng không thành. Trước khi về, Người ký bản Tạm ước mười bốn tháng chín, nhượng thêm một ít quyền lợi kinh tế, văn hóa, để có thêm vài tháng nữa."
    },
    {
-    "t": 579.7,
-    "x": "Vì có một nghịch lý. Khu vực tư nhân, kể cả hàng triệu hộ kinh doanh, tạo ra phần lớn việc làm, góp khoảng bốn mươi phần trăm của cải cả nước. Nhưng doanh nghiệp tư nhân của ta phần nhiều rất nhỏ. Nhiều hộ làm ăn giỏi mà không muốn lớn lên thành công ty, vì ngại thủ tục, ngại thanh tra, ngại đủ thứ. Một cái cây cứ muốn mình mãi là cây non, thì phải xem lại khí hậu, chứ đừng trách cái cây."
+    "t": 655.4,
+    "x": "Vài tháng thì đáng gì? Đáng lắm. Mỗi tháng là thêm thóc vào kho, thêm một lớp cán bộ, thêm một xưởng vũ khí được đưa lên chiến khu."
    },
    {
-    "t": 609.1,
-    "x": "Bên cạnh đó cũng có mặt trái. Có kẻ làm hàng giả, trốn thuế, phá môi trường, móc ngoặc với người có quyền để chiếm đất, chiếm dự án. Nghị quyết phải trả lời cả hai phía."
+    "t": 666.3,
+    "x": "Rồi Pháp gây hấn ở Hải Phòng, Lạng Sơn, gây đổ máu ở Hà Nội, và gửi tối hậu thư đòi ta hạ vũ khí. Đến đó, thứ bị đòi không còn là gạo hay ghế nữa. Nó là chính cái điều không thể nhường. Tối ngày mười chín tháng mười hai năm 1946, kháng chiến toàn quốc bùng nổ. Sáng hôm sau, Lời kêu gọi của Chủ tịch Hồ Chí Minh vang lên trên đài phát thanh."
    },
    {
-    "t": 622.2,
-    "x": "Nội dung, các bạn nhớ theo ba động tác. Động tác thứ nhất là nhìn nhận. Phát triển kinh tế tư nhân lành mạnh, theo cơ chế thị trường, là một yêu cầu khách quan, vừa cấp thiết, vừa lâu dài. Tư nhân là một động lực quan trọng để phát triển kinh tế."
+    "t": 692.6,
+    "x": "Vậy ý nghĩa của đường lối những năm ấy là gì? Các bạn viết ba ý. Một, xác định đúng kẻ thù chính, nhờ đó mới biết hòa với ai, đánh ai. Hai, gắn kháng chiến với kiến quốc, một bước lớn từ giành chính quyền sang giữ và xây chính quyền. Ba, mua được thời gian, đẩy được hai mươi vạn quân Tưởng ra khỏi miền Bắc, và bước vào kháng chiến trong tư thế đã chuẩn bị."
    },
    {
-    "t": 640.4,
-    "x": "Động tác thứ hai là mở đường. Xóa bỏ mọi rào cản, mọi định kiến. Khuyến khích hộ kinh doanh liên kết, lớn lên thành doanh nghiệp. Cho tư nhân góp vốn, mua cổ phần khi doanh nghiệp nhà nước cổ phần hóa. Thúc đẩy liên kết thành chuỗi giá trị với khu vực nhà nước, tập thể, và doanh nghiệp nước ngoài, để học công nghệ, học quản trị."
-   },
-   {
-    "t": 665.1,
-    "x": "Động tác thứ ba là giữ cho ngay ngắn. Phát huy mặt tích cực, đồng thời kiểm tra, giám sát, công khai, minh bạch, để ngăn chặn mặt tiêu cực."
-   },
-   {
-    "t": 676.0,
-    "x": "Nhìn nhận, mở đường, giữ cho ngay ngắn. Và kèm theo là những con số. Ít nhất một triệu doanh nghiệp vào năm 2020, hơn một triệu rưỡi vào năm 2025, hai triệu vào năm 2030. Tỷ trọng đóng góp vào tổng sản phẩm trong nước, tới khoảng sáu mươi đến sáu mươi lăm phần trăm vào năm 2030."
+    "t": 722.0,
+    "x": "Còn nếu phải nói bằng một câu. Người yếu muốn sống giữa những kẻ mạnh, thì phải biết rất rõ, điều gì mình có thể cho đi, và điều gì thì không."
    }
   ],
-  "cau": "11",
-  "chot": "Ba động tác: nhìn nhận (yêu cầu khách quan, động lực quan trọng), mở đường (xóa rào cản, định kiến), giữ cho ngay ngắn (giám sát, minh bạch)."
+  "chot": "Ý nghĩa: đúng kẻ thù chính, gắn kháng chiến với kiến quốc, tranh thủ được thời gian quý giá."
  },
  {
-  "ten": "Ý nghĩa: tin vào người dân",
+  "ten": "Mười sáu tháng mua được gì",
   "doan": [
    {
-    "t": 701.6,
-    "x": "Ý nghĩa của nghị quyết này, tôi mời các bạn viết theo ba tầng."
+    "t": 733.4,
+    "x": "Có bạn sẽ hỏi, cuối cùng vẫn phải đánh nhau, vậy nhân nhượng bao nhiêu lâu để làm gì? Câu hỏi hay. Ta thử tính sổ."
    },
    {
-    "t": 705.1,
-    "x": "Tầng thứ nhất, về lý luận. Nó làm rõ hơn thế nào là kinh tế thị trường định hướng xã hội chủ nghĩa. Kinh tế nhà nước giữ vai trò chủ đạo, kinh tế tư nhân là một động lực quan trọng. Hai bên không phải kẻ thắng người thua, mà mỗi bên một việc. Nhà nước lo những việc tư nhân không làm, hoặc không nên làm. Tư nhân thì nhanh nhạy, dám thử, dám chịu rủi ro."
+    "t": 742.3,
+    "x": "Tháng chín năm 1945, ta có một chính quyền mới lập, quân đội vài vạn người, vũ khí chắp vá, dân đang đói. Tháng mười hai năm 1946, nạn đói đã lùi. Hơn hai triệu rưỡi người biết chữ. Có Quốc hội, có Hiến pháp, có đồng tiền riêng. Bộ đội chính quy đã lên khoảng tám vạn người, chưa kể dân quân tự vệ khắp làng xã. Kho tàng, máy móc đã kịp chuyển dần lên căn cứ địa."
    },
    {
-    "t": 733.5,
-    "x": "Tầng thứ hai, về thực tiễn. Nó giải phóng nguồn lực nằm trong dân. Các bạn nghĩ xem, tiền trong tủ, mảnh đất bỏ không, cái khéo tay, cái ý tưởng nửa đêm chợt nghĩ ra. Những thứ ấy không nằm trong ngân sách nào cả. Chỉ khi người dân tin rằng, luật chơi công bằng, của mình làm ra sẽ là của mình, thì họ mới đem ra dùng."
+    "t": 772.8,
+    "x": "Còn phía đối phương? Hai mươi vạn quân Tưởng đã về nước, kéo theo chỗ dựa của Việt Quốc, Việt Cách. Từ bốn đội quân, chỉ còn một."
    },
    {
-    "t": 757.5,
-    "x": "Tầng thứ ba, về lòng tin. Nghị quyết nói thẳng hai chữ định kiến. Nghĩa là thừa nhận rằng, rào cản lớn nhất nhiều khi không nằm trong luật, mà nằm trong đầu."
+    "t": 784.8,
+    "x": "Và còn một thứ nữa, khó đếm mà rất lớn. Là chính nghĩa. Ta đã nhân nhượng đến mức cuối cùng. Cả nước thấy điều đó, thế giới cũng thấy. Cho nên khi Lời kêu gọi toàn quốc kháng chiến vang lên, không ai phải hỏi vì sao phải đánh. Câu trả lời đã nằm trong mười sáu tháng trước đó."
    },
    {
-    "t": 768.9,
-    "x": "Và liên hệ hôm nay thì sao? Mốc một triệu doanh nghiệp năm 2020 đã không đạt đúng hạn. Chủ trương đúng, nhưng con đường từ nghị quyết đến cái bàn làm việc của một cán bộ xã phường, còn rất dài. Vì vậy, năm 2025, Bộ Chính trị ra Nghị quyết sáu mươi tám, nâng lên một bậc nữa, coi kinh tế tư nhân là một động lực quan trọng nhất của nền kinh tế. Viết được tới đây, bài của các bạn vừa có lịch sử, vừa có hôm nay."
+    "t": 807.3,
+    "x": "Mười sáu tháng ấy, là mười sáu tháng biến một chính quyền mong manh, thành một quốc gia biết đánh."
    }
   ],
-  "cau": "11",
-  "chot": "Ý nghĩa theo ba tầng: lý luận (chủ đạo và động lực), thực tiễn (giải phóng nguồn lực trong dân), lòng tin (xóa định kiến). Liên hệ: Nghị quyết 68 năm 2025."
+  "chot": "Mười sáu tháng đổi được: nạn đói lùi, 2,5 triệu người biết chữ, Quốc hội, Hiến pháp, quân đội lớn lên, chỉ còn một kẻ thù, và chính nghĩa rõ ràng."
  },
  {
-  "ten": "Chốt lại tập bốn",
+  "ten": "Nói thử một bài làm",
   "doan": [
    {
-    "t": 802.1,
-    "x": "Ta quay lại câu hỏi đầu bài. Ai làm cho đất nước giàu lên?"
+    "t": 815.2,
+    "x": "Tôi nói thử khung bài làm câu bốn."
    },
    {
-    "t": 806.0,
-    "x": "Có một thời, câu trả lời là Nhà nước. Năm 1996, câu trả lời là toàn dân. Năm 2017, người ta nói rõ hơn, trong toàn dân ấy, có chị bán hàng ngày nào phải nhìn trước ngó sau."
+    "t": 817.5,
+    "x": "Mở bài. Mười sáu tháng sau Cách mạng Tháng Tám, là bài học hiếm có về việc một chính quyền yếu về vật chất, tồn tại giữa nhiều kẻ thù mạnh. Lời giải nằm trong bốn chữ, kháng chiến, kiến quốc."
    },
    {
-    "t": 820.6,
-    "x": "Mời các bạn cầm bút. Câu thứ nhất, sáu quan điểm của Đại hội tám, mỗi quan điểm sửa một cái sai nào? Câu thứ hai, vì sao kinh tế nhà nước là chủ đạo, mà kinh tế tư nhân lại là động lực, hai điều ấy có mâu thuẫn không? Câu thứ ba, vì sao hộ kinh doanh ngại lớn, và nghị quyết muốn gỡ chỗ nào?"
+    "t": 831.1,
+    "x": "Bối cảnh, gói trong ba bốn câu. Giặc đói, giặc dốt, giặc ngoại xâm. Ngày hai mươi lăm tháng mười một năm 1945, Chỉ thị ra đời."
    },
    {
-    "t": 843.4,
-    "x": "Nhưng giàu lên rồi thì sao? Có những gia đình lúc nghèo thì thương nhau, lúc khá giả lại xa nhau. Một đất nước cũng có thể như vậy. Tập cuối, ta sẽ hỏi câu khó nhất. Giàu lên, để trở thành một xã hội như thế nào? Hẹn gặp lại các bạn."
+    "t": 842.3,
+    "x": "Nội dung chủ trương. Mục tiêu, giữ vững độc lập. Kẻ thù chính, thực dân Pháp. Bốn nhiệm vụ. Sách lược ngoại giao."
+   },
+   {
+    "t": 852.6,
+    "x": "Quá trình thực hiện. Xây dựng, thì nêu chống đói, chống dốt, tổng tuyển cử, hiến pháp. Bảo vệ, thì chia hai giai đoạn, trước tháng ba năm 1946, hòa với Tưởng để đánh Pháp ở miền Nam. Sau đó, hòa với Pháp để đuổi Tưởng. Nhớ nêu Hiệp ước Hoa Pháp làm bản lề."
+   },
+   {
+    "t": 874.8,
+    "x": "Ý nghĩa. Xác định đúng kẻ thù. Gắn kháng chiến với kiến quốc. Giữ được chính quyền, tranh thủ được thời gian, chuẩn bị cho cuộc kháng chiến lâu dài."
+   },
+   {
+    "t": 886.7,
+    "x": "Bài học. Dựa vào dân. Lợi dụng mâu thuẫn trong hàng ngũ kẻ thù, nhân nhượng có nguyên tắc. Vừa hòa hoãn vừa chuẩn bị lực lượng."
+   },
+   {
+    "t": 897.6,
+    "x": "Liên hệ. Một nước không lớn, nằm giữa quan hệ của những nước lớn, hôm nay vẫn phải trả lời câu hỏi cũ. Điều gì có thể linh hoạt, và điều gì là bất biến? Độc lập, chủ quyền là bất biến. Cách làm thì ứng vạn biến."
    }
   ],
-  "chot": "Từ Nhà nước làm, đến toàn dân làm, đến gọi tên và trân trọng người dân làm ăn."
+  "chot": "Chia phần thực hiện thành hai mảng: xây dựng và bảo vệ. Phần bảo vệ có hai giai đoạn, bản lề là Hiệp ước Hoa – Pháp."
+ },
+ {
+  "ten": "Chốt lại",
+  "doan": [
+   {
+    "t": 914.4,
+    "x": "Người yếu muốn sống giữa những kẻ mạnh, phải biết rất rõ, điều gì mình có thể cho đi, và điều gì thì không."
+   },
+   {
+    "t": 922.7,
+    "x": "Mời các bạn cầm bút. Câu thứ nhất, ta đã nhân nhượng những gì, và không nhân nhượng điều gì? Câu thứ hai, vì sao chuyển từ hòa với Tưởng, sang hòa với Pháp? Câu thứ ba, vì sao kháng chiến phải đi cùng kiến quốc?"
+   },
+   {
+    "t": 939.1,
+    "x": "Chín năm sau, cuộc kháng chiến ấy thắng ở Điện Biên Phủ. Nhưng đất nước lại bị cắt làm đôi bên một dòng sông nhỏ. Tập sau, ta đến bờ sông ấy. Hẹn gặp lại các bạn."
+   }
+  ],
+  "chot": "Dĩ bất biến, ứng vạn biến: giữ nguyên tắc, linh hoạt cách làm."
  }
 ]

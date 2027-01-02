@@ -72,7 +72,7 @@ for blk in re.split(r'^## ',open(f'{W}loi/{n}.txt').read(),flags=re.M)[1:]:
         au.append(sil(.32));T+=.32
     au.append(sil(.75));T+=.75;ph.append(d);print(f'  {m[2]} · {time.time()-t0:.0f}s',flush=True)
 sf.write(f'/tmp/t{n}.wav',np.concatenate(au),SR);p=L+'podcast.js';h=open(p).read()
-ten=dict(re.findall(r'n: (\d), ten: "([^"]+)"',h))[str(n)];out=f'{L}audio/tap-{n}.mp3'
+ten=dict(re.findall(r'n: (\d+), ten: "([^"]+)"',h))[str(n)];out=f'{L}audio/tap-{n}.mp3'
 subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'/tmp/t{n}.wav','-af','loudnorm=I=-18.5:TP=-2:LRA=7','-ar','44100','-ac','1','-b:a','64k','-metadata',f'title=Tập {n}. {ten}','-metadata','album=Ôn tập Lịch sử Đảng','-metadata',f'track={n}',out],check=True)
 v=hashlib.sha1(open(out,'rb').read()).hexdigest()[:6]
 h=re.sub(rf'\n// --- tập {n} ---\n.*?\n// --- hết {n} ---','',h,flags=re.S).rstrip()

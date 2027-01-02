@@ -3,7 +3,7 @@
 Trang tĩnh ôn tập 11 câu hỏi tự luận môn Lịch sử Đảng Cộng sản Việt Nam, chạy trên GitHub Pages.
 
 - **Nội dung chính:** bối cảnh, nội dung, ý nghĩa, mạch nối giữa các câu, gợi ý mở bài và kết bài. Có chế độ che nội dung để tự nhớ.
-- **Podcast:** 5 tập, mỗi tập một trang riêng, kèm trang bản lời. Bấm vào đoạn nào thì nghe từ đoạn đó, chọn tốc độ từ 0,75× đến 2×.
+- **Podcast:** 12 tập (mỗi câu thi một tập, thêm tập tổng kết), mỗi tập một trang riêng, kèm trang bản lời. Bấm vào đoạn nào thì nghe từ đoạn đó, chọn tốc độ từ 0,75× đến 2×.
 
 Sửa câu chữ ngay trên trang bằng nút "Sửa câu chữ" (bản đã đăng lưu qua Google Apps Script, mã nguồn ở `cong-cu/luu-sua.gs`), hoặc sửa bản gốc trong `noi-dung.js`. Cách làm podcast nằm trong `cong-cu/`.
 

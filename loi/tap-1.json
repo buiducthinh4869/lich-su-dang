@@ -16,7 +16,7 @@
    },
    {
     "t": 37.9,
-    "x": "Tập này có hai câu chuyện. Một chuyện năm 1930, một chuyện năm 1941. Chuyện thứ nhất trả lời câu hỏi, vì sao yêu nước thôi chưa đủ. Chuyện thứ hai trả lời câu hỏi, vì sao có lúc người ta phải gác lại một điều mình rất tin."
+    "x": "Mỗi tập của chúng ta sẽ dành trọn cho một câu hỏi thi. Tập này là câu một, Cương lĩnh chính trị đầu tiên, năm 1930. Và điều làm người ta mất ngủ khi ấy, là một nghịch lý. Vì sao một dân tộc có thừa lòng yêu nước, mà đánh mãi không thắng?"
    }
   ],
   "chot": "Học một văn kiện là tìm ra câu hỏi mà nó trả lời. Biết câu hỏi thì nội dung tự có lý do để nhớ."
@@ -25,327 +25,286 @@
   "ten": "Yêu nước thôi chưa đủ",
   "doan": [
    {
-    "t": 56.3,
+    "t": 55.8,
     "x": "Chúng ta lùi về cuối thế kỷ mười chín. Nước mất. Và ngay lập tức, có người đứng lên."
    },
    {
-    "t": 63.9,
+    "t": 63.5,
     "x": "Các văn thân, sĩ phu theo tiếng gọi Cần Vương, đánh Pháp để khôi phục ngai vàng. Họ rất dũng cảm, và họ thua. Rồi đến cụ Phan Bội Châu, cụ tìm sang Nhật, mong nhờ một nước châu Á đã mạnh lên. Cụ Phan Châu Trinh thì nghĩ khác, cụ muốn mở mang dân trí trước, dựa vào luật pháp của chính nước Pháp để đòi cải cách. Sau nữa là Việt Nam Quốc dân Đảng, với cuộc khởi nghĩa Yên Bái tháng hai năm 1930, cũng bị dập tắt trong máu."
    },
    {
-    "t": 95.9,
+    "t": 95.4,
     "x": "Các bạn để ý nhé. Những con người ấy không thiếu lòng yêu nước. Họ cũng không thiếu can đảm, có người bước lên máy chém mà vẫn hiên ngang. Vậy họ thiếu cái gì?"
    },
    {
-    "t": 108.3,
+    "t": 107.8,
     "x": "Cần Vương thiếu một mục tiêu còn sức gọi người, vì chế độ cũ đã không bảo vệ nổi dân. Con đường nhờ người ngoài thì phụ thuộc vào lòng tốt của người ngoài. Con đường cải cách thì trông chờ kẻ cai trị tự nới tay. Còn khởi nghĩa Yên Bái thì nổ ra, khi phần đông dân chúng còn đứng ở bên ngoài."
    },
    {
-    "t": 132.2,
+    "t": 131.7,
     "x": "Khi viết bài thi, các bạn sẽ gọi điều này là khủng hoảng về đường lối cứu nước. Nhưng đừng viết cụm từ ấy như một câu khẩu hiệu. Hãy hiểu rằng, đằng sau nó là mấy thế hệ người giỏi nhất, tốt nhất của đất nước, đã thử gần hết các cánh cửa mà họ nhìn thấy, và cửa nào cũng đóng."
    }
   ],
-  "cau": "1",
   "chot": "Khủng hoảng đường lối nghĩa là có thừa lòng yêu nước và sự hy sinh, nhưng chưa có con đường nào đi tới nơi."
+ },
+ {
+  "ten": "Người thanh niên đi tìm câu trả lời",
+  "doan": [
+   {
+    "t": 155.1,
+    "x": "Trong lúc những cánh cửa trong nước lần lượt đóng lại, có một người chọn cách đi thật xa để nhìn cho rõ. Năm 1911, Nguyễn Tất Thành rời bến Nhà Rồng."
+   },
+   {
+    "t": 167.7,
+    "x": "Điều đáng chú ý không phải là ông đi, vì trước ông đã có nhiều người đi. Điều đáng chú ý là ông đi để làm gì. Cụ Phan Bội Châu sang Nhật để xin giúp đỡ. Còn người thanh niên này muốn xem nước Pháp và các nước khác làm thế nào, rồi về giúp đồng bào mình. Một người đi xin câu trả lời. Một người đi học cách tự trả lời."
+   },
+   {
+    "t": 193.0,
+    "x": "Ông làm phụ bếp, quét tuyết, đốt lò, rửa ảnh. Ông thấy ở Pháp cũng có người nghèo, ở Mỹ cũng có người da đen bị hành hình. Và ông rút ra một điều mà ở trong nước khó ai thấy được. Kẻ áp bức thì ở đâu cũng có, mà người bị áp bức thì ở đâu cũng là anh em. Cho nên kẻ thù không phải là người Pháp, mà là chủ nghĩa thực dân."
+   },
+   {
+    "t": 219.2,
+    "x": "Năm 1919, ông cùng những người yêu nước gửi tới Hội nghị Véc xai bản yêu sách tám điểm của nhân dân An Nam. Các cường quốc vừa nói rất hay về quyền tự quyết của các dân tộc. Nhưng bản yêu sách bị lờ đi. Bài học ấy đắt, mà rõ. Muốn được giải phóng, không thể trông vào lòng tốt của kẻ mạnh, chỉ có thể trông vào sức của chính mình."
+   },
+   {
+    "t": 245.1,
+    "x": "Một năm sau, ông đọc được bản luận cương của Lênin về vấn đề dân tộc và thuộc địa. Lần đầu tiên, có một học thuyết lớn nói thẳng về những người dân mất nước. Từ đó, ông tìm ra hướng đi, cứu nước theo con đường cách mạng vô sản."
+   },
+   {
+    "t": 264.3,
+    "x": "Các bạn để ý trình tự này nhé. Ông không bắt đầu từ một học thuyết rồi đi tìm chỗ áp dụng. Ông bắt đầu từ nỗi đau mất nước, rồi mới đi tìm học thuyết nào chữa được nó. Trình tự ấy giải thích vì sao, mười năm sau, Cương lĩnh do ông viết lại đặt độc lập dân tộc lên hàng đầu."
+   }
+  ],
+  "chot": "Nguyễn Ái Quốc đi từ nỗi đau mất nước đến lý luận, không đi ngược lại. Đó là gốc của sự sáng tạo trong Cương lĩnh."
  },
  {
   "ten": "Ba ngọn cờ quá giống nhau",
   "doan": [
    {
-    "t": 155.5,
+    "t": 288.3,
     "x": "Đến cuối những năm 1920, một cánh cửa mới hé ra. Nguyễn Ái Quốc tìm đến chủ nghĩa Mác – Lênin, mở lớp đào tạo cán bộ ở Quảng Châu, in cuốn Đường Kách mệnh. Phong trào công nhân, nông dân trong nước lớn rất nhanh."
    },
    {
-    "t": 173.0,
+    "t": 305.8,
     "x": "Nhưng lớn nhanh thì sinh chuyện. Chỉ trong nửa sau năm 1929, trong nước có tới ba tổ chức cộng sản. Đông Dương Cộng sản Đảng. An Nam Cộng sản Đảng. Và Đông Dương Cộng sản Liên đoàn."
    },
    {
-    "t": 187.7,
+    "t": 320.5,
     "x": "Các bạn thử đặt mình vào vai một người thợ ở nhà máy sợi Nam Định lúc ấy. Hôm nay có người đến vận động anh, nói về độc lập, về quyền của thợ. Anh thấy đúng quá. Tuần sau, một người khác đến, cũng nói về độc lập, về quyền của thợ, nhưng lại bảo nhóm kia chưa phải là cộng sản thật. Anh sẽ nghĩ gì? Có lẽ anh về nhà, và không theo ai cả."
    },
    {
-    "t": 212.9,
+    "t": 345.7,
     "x": "Cái nguy của sự chia rẽ nằm ở đó. Nó không chỉ làm lực lượng nhỏ đi. Nó làm người ta mất lòng tin, đúng vào lúc cần lòng tin nhất."
    },
    {
-    "t": 223.8,
+    "t": 356.5,
     "x": "Vậy là đầu năm 1930, cách mạng Việt Nam có hai khoảng trống cùng lúc. Một khoảng trống về đường lối, là đi đường nào. Và một khoảng trống về tổ chức, là ai dẫn đi. Các bạn nhớ hai khoảng trống này, vì toàn bộ ý nghĩa của Cương lĩnh, chính là lấp hai khoảng trống ấy."
    }
   ],
-  "cau": "1",
   "chot": "Bối cảnh cần viết được hai vế: khủng hoảng đường lối và chia rẽ tổ chức. Phần ý nghĩa sẽ đáp lại đúng hai vế này."
  },
  {
   "ten": "Một văn bản rất ngắn",
   "doan": [
    {
-    "t": 244.1,
+    "t": 376.8,
     "x": "Nguyễn Ái Quốc, với tư cách phái viên của Quốc tế Cộng sản, tới Hương Cảng. Từ mùng sáu tháng một đến mùng bảy tháng hai năm 1930, ông chủ trì hội nghị hợp nhất. Các tổ chức bỏ thành kiến cũ, lập ra một đảng duy nhất, lấy tên là Đảng Cộng sản Việt Nam."
    },
    {
-    "t": 262.9,
+    "t": 395.7,
     "x": "Hội nghị thông qua Chánh cương vắn tắt, Sách lược vắn tắt, cùng Chương trình tóm tắt và Điều lệ vắn tắt. Chánh cương và Sách lược hợp lại, chính là Cương lĩnh chính trị đầu tiên."
    },
    {
-    "t": 277.5,
+    "t": 410.3,
     "x": "Hãy để ý chữ vắn tắt. Chánh cương chỉ dài chừng ba trăm chữ, ngắn hơn một trang giấy thi của các bạn. Vì sao lại ngắn thế? Vì nó viết cho người phải giấu trong người, phải học thuộc, phải nói lại cho người không biết chữ. Ngắn, mà trả lời đủ những câu hỏi lớn nhất. Đi đâu? Đánh ai? Cùng với ai? Bằng cách nào? Ai dẫn đường?"
    },
    {
-    "t": 303.4,
+    "t": 436.2,
     "x": "Ta đi lần lượt nhé, và các bạn sẽ thấy, bảy nội dung trong đề cương thật ra chỉ là trả lời cho những câu hỏi ấy."
    }
   ],
-  "cau": "1",
   "chot": "Nhớ bảy nội dung bằng các câu hỏi: đi đâu, làm gì trước, cùng ai, bằng cách nào, bạn bè ở đâu, ai dẫn đường, dựa vào lý luận nào."
  },
  {
   "ten": "Đi đâu, và làm gì trước",
   "doan": [
    {
-    "t": 313.3,
+    "t": 446.1,
     "x": "Câu hỏi thứ nhất, đi đâu? Cương lĩnh viết, làm tư sản dân quyền cách mạng và thổ địa cách mạng, để đi tới xã hội cộng sản."
    },
    {
-    "t": 323.8,
+    "t": 456.6,
     "x": "Nghe thì khó, nhưng ý rất rõ. Có hai chặng. Chặng đầu, giành độc lập và ruộng đất. Chặng sau, xây một xã hội không còn người bóc lột người. Điểm mới là hai chặng ấy nối liền nhau. Trước đó, người ta đánh Pháp, rồi sao nữa thì chưa rõ. Lần đầu tiên có một đường lối trả lời luôn cả câu, độc lập rồi thì đời người dân sẽ khác đi thế nào."
    },
    {
-    "t": 350.8,
+    "t": 483.6,
     "x": "Câu hỏi thứ hai, làm gì trước? Đánh đổ đế quốc Pháp và phong kiến, làm cho nước Nam hoàn toàn độc lập. Các bạn gạch chân giúp tôi ba chữ hoàn toàn độc lập, và để ý rằng, việc đánh đế quốc được đặt lên trước."
    },
    {
-    "t": 367.4,
+    "t": 500.2,
     "x": "Rồi văn bản ngắn ngủi ấy nói tiếp đến những chuyện rất đời thường. Nam nữ bình quyền. Ai cũng được đi học. Ngày làm tám giờ. Bỏ sưu thuế cho dân cày nghèo. Lấy ruộng của đế quốc chia cho họ."
    },
    {
-    "t": 382.4,
+    "t": 515.2,
     "x": "Tôi mong các bạn dừng ở đây một chút. Một chị công nhân phải làm việc từ tờ mờ sáng đến tối mịt, mà nghe thấy có người viết ra rằng, chị chỉ nên làm tám giờ một ngày. Với chị, độc lập không còn là một chữ xa xôi nữa. Nó là được về nhà sớm với con. Đó là lý do cùng nói hai tiếng độc lập, mà lần này, người nghèo đi theo."
    }
   ],
-  "cau": "1",
   "chot": "Nét sâu nhất của Cương lĩnh: gắn độc lập của nước với đời sống của từng người dân."
+ },
+ {
+  "ten": "Vì sao đánh đế quốc phải đứng trước",
+  "doan": [
+   {
+    "t": 540.9,
+    "x": "Ta dừng lại ở chỗ khó nhất của Cương lĩnh, cũng là chỗ phân biệt một bài khá với một bài giỏi. Đó là quan hệ giữa hai nhiệm vụ, chống đế quốc và chống phong kiến."
+   },
+   {
+    "t": 553.9,
+    "x": "Một người tá điền làng quê năm 1930 có hai kẻ đè lên vai. Gần nhất là ông địa chủ, người anh ta gặp mỗi vụ gặt. Xa hơn là chính quyền thuộc địa, người anh ta gặp qua tờ giấy thuế. Nếu hỏi anh ghét ai hơn, có khi anh chỉ vào ông địa chủ trước, vì ông ấy ở ngay đầu làng."
+   },
+   {
+    "t": 574.7,
+    "x": "Nhưng ai giữ cho cái trật tự ấy đứng vững? Ai cho lính về làng khi dân không chịu nộp tô? Là chính quyền thuộc địa. Đánh địa chủ mà không đánh đế quốc, thì giống như tát nước ở thuyền mà không bịt lỗ thủng. Cho nên đế quốc phải được đặt lên trước."
+   },
+   {
+    "t": 594.6,
+    "x": "Nhưng nếu chỉ nói đánh Pháp, mà không nói gì đến ruộng, thì người tá điền sẽ hỏi, Pháp đi rồi, tôi có ruộng không, hay lại cày thuê như cũ? Cho nên việc ruộng đất không thể bỏ. Cương lĩnh xử lý chỗ này rất khéo. Ruộng đất phải lấy trước hết là của đế quốc, đem chia cho dân cày nghèo. Như vậy, người nghèo có phần, mà những địa chủ nhỏ còn lòng yêu nước chưa bị đẩy sang phía bên kia."
+   },
+   {
+    "t": 623.4,
+    "x": "Viết vào bài thi, các bạn có thể nói thế này. Cương lĩnh giải quyết đúng đắn quan hệ giữa dân tộc và giai cấp, trong đó nhiệm vụ chống đế quốc, giành độc lập dân tộc, được đặt ở vị trí hàng đầu. Và thêm một câu giải thích, vì đế quốc là chỗ dựa của cả chế độ áp bức, không lật nó thì quyền lợi của giai cấp nào cũng không giữ được."
+   }
+  ],
+  "chot": "Hai nhiệm vụ gắn bó, nhưng chống đế quốc đứng trước, vì đế quốc là chỗ dựa của toàn bộ chế độ áp bức."
  },
  {
   "ten": "Cùng với ai, và bằng cách nào",
   "doan": [
    {
-    "t": 408.2,
+    "t": 649.7,
     "x": "Câu hỏi thứ ba, cùng với ai? Cương lĩnh nói, công nhân và nông dân là gốc. Điều này dễ hiểu, vì họ đông nhất, và khổ nhất."
    },
    {
-    "t": 416.9,
+    "t": 658.4,
     "x": "Nhưng cái khéo nằm ở phần sau. Với tiểu tư sản, trí thức, trung nông, thì phải lôi kéo về phía mình. Với phú nông, trung tiểu địa chủ, tư bản An Nam, nếu họ chưa ra mặt phản cách mạng, thì lợi dụng, ít ra cũng làm cho họ đứng trung lập. Chỉ ai đã ra mặt chống lại, mới đánh đổ."
    },
    {
-    "t": 439.1,
+    "t": 680.6,
     "x": "Các bạn thấy không, đây là cách nghĩ của người hiểu xứ mình. Ở một nước thuộc địa, ông địa chủ nhỏ và anh tá điền có mâu thuẫn, nhưng cả hai đều mất nước. Cương lĩnh nhìn thấy điều chung ấy. Mầm của tư tưởng đại đoàn kết nằm ngay ở đây."
    },
    {
-    "t": 458.7,
+    "t": 700.2,
     "x": "Câu hỏi thứ tư, bằng cách nào? Bằng sức mạnh của quần chúng, bằng bạo lực cách mạng. Cứng ở nguyên tắc, là không đem lợi ích của công nông ra đổi lấy thỏa hiệp. Mềm ở cách làm, là tranh thủ mọi người có thể tranh thủ."
    },
    {
-    "t": 475.0,
+    "t": 716.5,
     "x": "Còn lại ba câu hỏi, ta đi nhanh hơn. Bạn bè ở đâu? Cách mạng Việt Nam là một bộ phận của cách mạng thế giới, phải liên lạc với các dân tộc bị áp bức, và với chính giai cấp vô sản Pháp. Nghĩa là, kẻ thù là chế độ thực dân, không phải người dân Pháp. Ai dẫn đường? Giai cấp vô sản, thông qua đảng của mình. Dựa vào lý luận nào? Chủ nghĩa Mác – Lênin, nhưng vận dụng vào một nước thuộc địa, chứ không bê nguyên về."
    }
   ],
-  "cau": "1",
   "chot": "Lực lượng: lấy công nông làm gốc, tranh thủ tối đa các tầng lớp khác. Đây là mầm của đại đoàn kết dân tộc."
+ },
+ {
+  "ten": "Đặt cạnh những bản cương lĩnh khác",
+  "doan": [
+   {
+    "t": 747.4,
+    "x": "Muốn thấy một người cao, hãy để anh ta đứng cạnh người khác. Ta đặt Cương lĩnh cạnh hai đường lối cùng thời."
+   },
+   {
+    "t": 757.1,
+    "x": "Cạnh đường lối của Việt Nam Quốc dân Đảng. Đảng này cũng đánh Pháp, cũng hy sinh oanh liệt. Nhưng cơ sở trong quần chúng thì mỏng, chưa vươn sâu tới người thợ và người cày, và về việc độc lập rồi đời sống người nghèo ra sao, thì chưa có câu trả lời đủ rõ. Cương lĩnh thì có cả hai."
+   },
+   {
+    "t": 780.5,
+    "x": "Cạnh Luận cương tháng mười năm 1930, ra đời chỉ tám tháng sau. Hai văn kiện giống nhau ở mục tiêu, ở vai trò lãnh đạo của Đảng, ở việc lấy công nông làm lực lượng chính. Nhưng Luận cương nhấn mạnh đấu tranh giai cấp và cách mạng ruộng đất, chưa nêu được mâu thuẫn chủ yếu là giữa dân tộc Việt Nam với đế quốc Pháp. Nó cũng đánh giá chưa đúng khả năng yêu nước của các tầng lớp khác, như tiểu tư sản, tư sản dân tộc, và một bộ phận địa chủ nhỏ."
+   },
+   {
+    "t": 817.7,
+    "x": "Vì sao lại có sự khác nhau ấy, khi người viết đều là những người cộng sản trung kiên? Vì khi đó, quan điểm của Quốc tế Cộng sản đang nghiêng mạnh về đấu tranh giai cấp, và nhiều người áp quan điểm ấy vào Việt Nam, mà chưa nhìn hết chỗ riêng của một nước thuộc địa. So sánh như thế, ta mới thấy chữ sáng tạo trong Cương lĩnh không phải lời khen cho có. Nó là việc dám nghĩ khác, khi nghĩ giống thì an toàn hơn."
+   }
+  ],
+  "chot": "So với Luận cương 10/1930, Cương lĩnh hơn ở hai điểm: nêu đúng mâu thuẫn dân tộc là chủ yếu, và nhìn rộng hơn về lực lượng cách mạng."
  },
  {
   "ten": "Ý nghĩa: vì sao nó quan trọng đến thế",
   "doan": [
    {
-    "t": 505.9,
+    "t": 849.9,
     "x": "Bây giờ đến phần nhiều điểm nhất, mà cũng hay bị viết sáo nhất. Ý nghĩa."
    },
    {
-    "t": 510.4,
+    "t": 854.3,
     "x": "Tôi bày cho các bạn một mẹo. Khi muốn hiểu ý nghĩa của một sự kiện, hãy thử bỏ nó ra khỏi lịch sử, xem cái gì sụp xuống."
    },
    {
-    "t": 519.7,
+    "t": 863.7,
     "x": "Bỏ hội nghị đầu năm 1930 đi. Ba tổ chức tiếp tục tranh giành từng chi bộ, người thợ Nam Định của chúng ta vẫn không biết theo ai. Lòng yêu nước vẫn đầy, nhưng chảy theo trăm ngả. Vậy ý nghĩa đầu tiên của Cương lĩnh, là chấm dứt cuộc khủng hoảng về đường lối và tổ chức. Các bạn thấy chưa, nó đáp đúng vào hai khoảng trống ta nói lúc đầu."
    },
    {
-    "t": 546.2,
+    "t": 890.2,
     "x": "Ý nghĩa thứ hai, về lý luận. Mác viết chủ yếu về các nước công nghiệp châu Âu. Còn ở đây là một nước thuộc địa, chín mươi phần trăm là nông dân. Cương lĩnh không chép lại. Nó đặt giải phóng dân tộc lên trước, và như thế là góp thêm vào kho lý luận một câu trả lời cho các nước thuộc địa."
    },
    {
-    "t": 569.0,
+    "t": 913.0,
     "x": "Ý nghĩa thứ ba, về thực tiễn. Mười lăm năm sau, tháng tám năm 1945, người dân cả nước đứng dậy. Cái tổ chức dẫn họ đi, và cái hướng mà họ đi, bắt đầu từ mấy trang giấy vắn tắt này."
    },
    {
-    "t": 585.2,
+    "t": 929.2,
     "x": "Nếu chỉ được nhớ một câu, hãy nhớ câu này. Cương lĩnh 1930 biến lòng yêu nước từ một tình cảm, thành một con đường."
    }
   ],
-  "cau": "1",
   "chot": "Ý nghĩa viết theo ba tầng: chấm dứt khủng hoảng, đóng góp lý luận cho cách mạng thuộc địa, mở đường tới Cách mạng Tháng Tám."
  },
  {
-  "ten": "Mười một năm đi vòng",
+  "ten": "Nói thử một bài làm",
   "doan": [
    {
-    "t": 596.4,
-    "x": "Chúng ta sang câu chuyện thứ hai. Nhưng giữa hai chuyện có một khúc quanh mà đề cương nói rất ít, trong khi nó lại là chìa khóa."
+    "t": 940.3,
+    "x": "Bây giờ tôi nói thử cho các bạn nghe một bài làm ngắn, để các bạn thấy các ý nối với nhau thế nào. Đừng chép lại. Hãy nghe cái khung."
    },
    {
-    "t": 605.9,
-    "x": "Chỉ tám tháng sau hội nghị hợp nhất, tháng mười năm 1930, Đảng có một văn kiện mới, là Luận cương chính trị. Luận cương có nhiều điểm đúng, nhưng nó đặt nặng đấu tranh giai cấp, chưa nêu bật được rằng, ở xứ này, mâu thuẫn lớn nhất là giữa cả dân tộc với đế quốc. Nó cũng e dè với các tầng lớp ngoài công nông. Cách nghĩ rộng rãi của Cương lĩnh, trong nhiều năm, bị xem là chưa đủ tính giai cấp."
+    "t": 950.5,
+    "x": "Mở bài. Đầu năm 1930, điều cách mạng Việt Nam thiếu không phải là lòng yêu nước, mà là một đường lối đúng, và một tổ chức thống nhất. Cương lĩnh chính trị đầu tiên ra đời để đáp lại hai sự thiếu ấy."
    },
    {
-    "t": 638.8,
-    "x": "Tôi kể điều này không phải để chê ai. Những người viết Luận cương còn rất trẻ, rất tận tụy, nhiều người đã hy sinh trong tù. Tôi kể, để các bạn thấy rằng, đường lối đúng không tự nhiên được công nhận. Nó phải đi một vòng mười một năm, rồi mới trở về."
+    "t": 966.7,
+    "x": "Thân bài, đoạn một, bối cảnh. Các phong trào yêu nước theo khuynh hướng phong kiến và tư sản đều thất bại, tức là khủng hoảng đường lối. Ba tổ chức cộng sản hoạt động riêng rẽ, tức là nguy cơ chia rẽ. Hội nghị hợp nhất họp đầu năm 1930, do Nguyễn Ái Quốc chủ trì."
    },
    {
-    "t": 659.7,
-    "x": "Và nơi nó trở về, là một lán nhỏ giữa núi rừng Pác Bó."
+    "t": 987.8,
+    "x": "Đoạn hai, nội dung. Nêu lần lượt, mục tiêu chiến lược, nhiệm vụ trước mắt, lực lượng, phương pháp, đoàn kết quốc tế, vai trò lãnh đạo của Đảng, và nền tảng lý luận. Mỗi ý một câu nội dung, cộng một câu vì sao."
+   },
+   {
+    "t": 1004.6,
+    "x": "Đoạn ba, ý nghĩa. Chấm dứt khủng hoảng, đóng góp lý luận, mở đường cho thắng lợi sau này. Rồi thêm một câu so sánh với Luận cương tháng mười, để thấy giá trị của việc đặt dân tộc lên hàng đầu."
+   },
+   {
+    "t": 1020.8,
+    "x": "Kết bài. Giá trị bền nhất của Cương lĩnh là cách đặt vấn đề, bắt đầu từ thực tế của dân tộc mình, rồi mới tìm đến lý luận. Liên hệ, khi học mô hình của nước ngoài hôm nay, từ kinh tế đến giáo dục, ta vẫn cần đúng trình tự ấy."
+   },
+   {
+    "t": 1038.7,
+    "x": "Các bạn thấy không, cả bài chỉ trả lời một câu hỏi. Thiếu cái gì, và Cương lĩnh bù vào cái gì."
    }
   ],
-  "cau": "2",
-  "chot": "Mạch ngầm nối câu 1 với câu 2: Cương lĩnh đặt dân tộc lên trước, Luận cương nghiêng về giai cấp, Trung ương 8 đưa dân tộc trở lại vị trí hàng đầu."
+  "chot": "Khung bài: hai thiếu hụt, bảy nội dung kèm vì sao, ba tầng ý nghĩa, một câu so sánh, một liên hệ cụ thể."
  },
  {
-  "ten": "Một cổ hai tròng",
+  "ten": "Chốt lại",
   "doan": [
    {
-    "t": 664.9,
-    "x": "Hãy nhìn thế giới lúc ấy. Tháng chín năm 1939, chiến tranh thế giới bùng nổ. Tháng sáu năm 1940, nước Pháp, cái đế quốc mà người Việt tưởng không gì đánh nổi, thua Đức chỉ sau vài tuần."
+    "t": 1046.3,
+    "x": "Trước khi chia tay, các bạn lấy một tờ giấy trắng, và trả lời ba câu. Thứ nhất, Cương lĩnh lấp những khoảng trống nào? Thứ hai, vì sao chống đế quốc đứng trước chống phong kiến? Thứ ba, Cương lĩnh khác Luận cương tháng mười ở đâu?"
    },
    {
-    "t": 680.2,
-    "x": "Ở Đông Dương, tháng chín năm 1940, quân Nhật kéo vào. Chính quyền Pháp ở đây nhanh chóng nhượng bộ, rồi cùng Nhật cai trị. Người dân từ chỗ đeo một cái tròng, nay đeo hai. Pháp thu thuế, Nhật bắt nhổ lúa trồng đay. Nông dân khổ đã đành, mà người buôn bán, chủ xưởng, cả một số địa chủ cũng điêu đứng."
+    "t": 1064.9,
+    "x": "Viết được bằng lời của mình, là các bạn đã nắm xương sống của câu một."
    },
    {
-    "t": 705.0,
-    "x": "Chính chỗ này là mấu chốt. Khi ách áp bức đè lên tất cả mọi người, thì điều chia rẽ họ, tự nhiên nhỏ lại. Điều chung, là mất nước, thì lớn lên."
-   },
-   {
-    "t": 716.2,
-    "x": "Cùng lúc đó, lòng dân đã sôi. Bắc Sơn, Nam Kỳ, Đô Lương, ba cuộc nổi dậy trong vòng chưa đầy nửa năm. Tất cả đều bị dìm trong máu. Người ta sẵn sàng chết, nhưng sức còn lẻ tẻ, và thời cơ chưa tới."
-   },
-   {
-    "t": 731.7,
-    "x": "Đầu năm 1941, Nguyễn Ái Quốc về nước, sau ba mươi năm xa Tổ quốc. Tháng năm, ông chủ trì Hội nghị Trung ương lần thứ tám."
-   },
-   {
-    "t": 742.4,
-    "x": "À, các bạn cẩn thận một chi tiết. Đức tấn công Liên Xô ngày hai mươi hai tháng sáu năm 1941, tức là sau hội nghị hơn một tháng. Nhiều đề cương viết nó thành bối cảnh của hội nghị. Các bạn đừng viết theo."
+    "t": 1071.5,
+    "x": "Nhưng câu chuyện chưa dừng. Cách nghĩ đúng đắn ấy, lạ thay, lại bị gác sang một bên suốt nhiều năm. Nó sẽ trở lại ở đâu, và khi nào? Tập sau, ta lên Pác Bó. Hẹn gặp lại các bạn."
    }
   ],
-  "cau": "2",
-  "chot": "Dưới hai tầng áp bức, mọi giai cấp cùng mất quyền lợi. Vì thế mâu thuẫn dân tộc nổi lên trên mâu thuẫn giai cấp."
- },
- {
-  "ten": "Gác lại một điều mình tin",
-  "doan": [
-   {
-    "t": 758.3,
-    "x": "Bây giờ, hãy hình dung cuộc họp ấy. Ngồi quanh đó là những người cộng sản. Họ vào Đảng vì tin rằng người cày phải có ruộng. Nhiều người đã ở tù vì niềm tin đó. Và hôm nay, họ phải quyết định, tạm gác khẩu hiệu cách mạng ruộng đất lại."
-   },
-   {
-    "t": 775.2,
-    "x": "Khó chứ. Gác một điều mình không tin thì dễ. Gác một điều mình rất tin, vì một điều còn lớn hơn, mới là khó."
-   },
-   {
-    "t": 783.5,
-    "x": "Lý lẽ của hội nghị rất thẳng. Nếu không giải phóng được dân tộc, thì quyền lợi của giai cấp, đến vạn năm cũng không đòi lại được. Nói theo cách của ta, khi cả ngôi nhà đang cháy, thì đừng cãi nhau xem ai ở phòng nào."
-   },
-   {
-    "t": 800.3,
-    "x": "Từ quyết định gốc ấy, những nội dung khác nối ra rất tự nhiên. Các bạn nghe xem có phải không nhé."
-   },
-   {
-    "t": 807.6,
-    "x": "Đã đặt dân tộc lên trên hết, thì phải tập hợp tất cả mọi người yêu nước. Thế là có Mặt trận Việt Minh, không phân biệt thợ thuyền, dân cày, phú nông, địa chủ, tư bản bản xứ."
-   },
-   {
-    "t": 821.9,
-    "x": "Đã là việc của dân tộc, thì mỗi dân tộc phải tự quyết lấy mình. Thế là vấn đề được giải quyết trong khuôn khổ từng nước, Việt Nam, Lào, Campuchia, mỗi nước một mặt trận riêng, mà vẫn đoàn kết với nhau."
-   },
-   {
-    "t": 837.4,
-    "x": "Đã là công của toàn dân, thì nhà nước sau này cũng phải là của toàn dân. Thế là không nói lập chính quyền Xô viết công nông nữa, mà nói lập nước Việt Nam Dân chủ Cộng hòa."
-   },
-   {
-    "t": 849.3,
-    "x": "Và đã muốn thắng, thì phải có lực lượng, có thời cơ. Thế là khởi nghĩa vũ trang trở thành nhiệm vụ trung tâm, đi từ khởi nghĩa từng phần, đến tổng khởi nghĩa."
-   },
-   {
-    "t": 863.1,
-    "x": "Sáu nội dung, nhưng chỉ có một gốc. Học như vậy, các bạn không cần học thuộc, vì ý này gọi ý kia."
-   }
-  ],
-  "cau": "2",
-  "chot": "Sáu nội dung mọc ra từ một gốc là giải phóng dân tộc trên hết: mâu thuẫn chủ yếu, nhiệm vụ, dân tộc tự quyết, Việt Minh, nhà nước của toàn dân, khởi nghĩa vũ trang."
- },
- {
-  "ten": "Ý nghĩa: bốn năm trước mùa thu",
-  "doan": [
-   {
-    "t": 870.8,
-    "x": "Ta lại dùng mẹo cũ. Thử bỏ hội nghị này đi."
-   },
-   {
-    "t": 874.1,
-    "x": "Tháng tám năm 1945, Nhật đầu hàng Đồng minh. Ở Việt Nam, Pháp thì đã bị Nhật lật đổ từ tháng ba, Nhật thì vừa thua trận, còn quân Đồng minh thì chưa kịp vào. Một khoảng trống quyền lực mở ra, và nó chỉ mở trong vài tuần."
-   },
-   {
-    "t": 890.8,
-    "x": "Cơ hội như thế, có thể một trăm năm mới đến một lần. Nhưng cơ hội đến với mọi người như nhau. Vì sao có người nắm được? Vì họ đã có sẵn một mặt trận, có đội vũ trang, có khu căn cứ, có lá cờ, và có cả tên của nhà nước tương lai. Tất cả những thứ đó, được đặt nền từ tháng năm năm 1941."
-   },
-   {
-    "t": 917.2,
-    "x": "Vậy ý nghĩa lớn nhất của Hội nghị Trung ương tám, là có ý nghĩa quyết định đối với thắng lợi của Cách mạng Tháng Tám. Khi viết câu ấy, các bạn nhớ viết thêm vì sao, như ta vừa nói."
-   },
-   {
-    "t": 931.8,
-    "x": "Ý nghĩa thứ hai, hội nghị hoàn chỉnh sự chuyển hướng chiến lược, đã bắt đầu từ Hội nghị Trung ương sáu, tháng mười một năm 1939. Nó khắc phục hạn chế của Luận cương, và trở về với tinh thần của Cương lĩnh đầu tiên."
-   },
-   {
-    "t": 951.0,
-    "x": "Ý nghĩa thứ ba, tôi nghĩ là sâu nhất, là sự trưởng thành. Một tổ chức non trẻ thường nghĩ rằng, trung thành nghĩa là không bao giờ thay đổi. Một tổ chức trưởng thành thì phân biệt được, cái gì là đích, cái gì là đường. Đích thì giữ. Đường thì có thể đổi."
-   }
-  ],
-  "cau": "2",
-  "chot": "Ý nghĩa viết theo ba tầng: quyết định thắng lợi Tháng Tám, hoàn chỉnh sự chuyển hướng chiến lược, trưởng thành về tư duy."
- },
- {
-  "ten": "Mang được gì về cho hôm nay",
-  "doan": [
-   {
-    "t": 973.1,
-    "x": "Nếu đề hỏi bài học, các bạn có thể viết bốn ý. Lợi ích dân tộc là trên hết. Kiên định mục tiêu, nhưng linh hoạt cách làm. Đại đoàn kết, mở rộng tới mức rộng nhất có thể. Và chuẩn bị sẵn để đón thời cơ."
-   },
-   {
-    "t": 987.7,
-    "x": "Phần liên hệ thì đừng viết chung chung. Hãy lấy một chuyện cụ thể. Ví dụ, khi nước ta mở cửa hội nhập, có những ngành phải chịu cạnh tranh gắt gao, lợi ích ngành này khác lợi ích ngành kia. Câu hỏi đặt ra vẫn là câu hỏi năm 1941. Lợi ích nào là lợi ích chung lâu dài, và ai sẽ được hỗ trợ khi phải nhường bước? Viết được như thế, người chấm sẽ biết là bạn hiểu, chứ không phải bạn thuộc."
-   }
-  ],
-  "cau": "2",
-  "chot": "Liên hệ nên có một tình huống cụ thể, và chỉ ra nó giống câu hỏi lịch sử ở chỗ nào."
- },
- {
-  "ten": "Chốt lại tập một",
-  "doan": [
-   {
-    "t": 1021.0,
-    "x": "Trước khi chia tay, ta nối hai câu chuyện lại."
-   },
-   {
-    "t": 1024.2,
-    "x": "Năm 1930, những người yêu nước tìm ra một con đường chung. Năm 1941, chính họ dám điều chỉnh con đường ấy, để cả dân tộc cùng đi được. Lần đầu là gom lại. Lần sau là mở ra."
-   },
-   {
-    "t": 1039.5,
-    "x": "Các bạn thử làm một việc nhỏ. Tắt tập này đi, lấy một tờ giấy trắng, và viết ra hai câu. Câu thứ nhất, Cương lĩnh 1930 lấp những khoảng trống nào? Câu thứ hai, năm 1941, Đảng gác lại điều gì, và để giữ điều gì? Viết được hai câu ấy bằng lời của mình, là các bạn đã nắm xương sống của hai câu hỏi thi."
-   },
-   {
-    "t": 1064.5,
-    "x": "Ở tập sau, chúng ta sẽ đến với mùa thu năm 1945. Giành được chính quyền rồi, người ta mở kho bạc ra, và thấy nó gần như trống không. Một chính quyền tay trắng, đứng giữa mấy đội quân nước ngoài, thì sống bằng cách nào? Hẹn gặp lại các bạn."
-   }
-  ],
-  "chot": "1930 là gom lại thành một con đường. 1941 là mở con đường ấy ra cho cả dân tộc."
+  "chot": "Cương lĩnh 1930 biến lòng yêu nước từ một tình cảm thành một con đường."
  }
 ]

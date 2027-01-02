@@ -44,7 +44,7 @@ const CAU = [
   sua: ["Đề cương ghi “thâu tóm ruộng đất của thực dân”. Chữ trong văn kiện là thâu hết ruộng đất của đế quốc chủ nghĩa làm của công, chia cho dân cày nghèo."]
 },
 {
-  n: 2, ch: 1, nam: "1941", ten: "Hội nghị Trung ương 8", tap: 1,
+  n: 2, ch: 1, nam: "1941", ten: "Hội nghị Trung ương 8", tap: 2,
   hoi: "Hoàn cảnh lịch sử, nội dung và ý nghĩa Hội nghị Trung ương 8 của Đảng (5/1941).",
   cot: "Đảng dám gác lại một mục tiêu mình rất tin, là cách mạng ruộng đất, để dồn toàn lực cho việc sống còn: giải phóng dân tộc.",
   boi: [
@@ -88,7 +88,7 @@ const CAU = [
   ]
 },
 {
-  n: 3, ch: 2, nam: "1945", ten: "Tình hình sau Cách mạng Tháng Tám", tap: 2,
+  n: 3, ch: 2, nam: "1945", ten: "Tình hình sau Cách mạng Tháng Tám", tap: 3,
   hoi: "Hãy phân tích tình hình Việt Nam (những thuận lợi và khó khăn) sau Cách mạng tháng 8/1945.",
   cot: "Giành được chính quyền trong khoảng nửa tháng, nhưng giữ được nó mới là thử thách. Khó khăn đến cùng một lúc, còn thuận lợi lớn nhất là lòng dân.",
   boi: [
@@ -123,7 +123,7 @@ const CAU = [
   sua: ["Phần khó khăn trong nước của đề cương chỉ nhắc quân Anh ở phía Nam, thiếu khoảng 20 vạn quân Tưởng từ vĩ tuyến 16 trở ra Bắc. Ý này bắt buộc phải có."]
 },
 {
-  n: 4, ch: 2, nam: "1945–1946", ten: "Xây dựng và bảo vệ chính quyền", tap: 2,
+  n: 4, ch: 2, nam: "1945–1946", ten: "Xây dựng và bảo vệ chính quyền", tap: 4,
   hoi: "Nội dung, ý nghĩa của chủ trương xây dựng và bảo vệ chính quyền cách mạng (1945–1946).",
   cot: "Vừa kháng chiến vừa kiến quốc. Trong nước thì dựa vào dân, với bên ngoài thì nhân nhượng có nguyên tắc, để không phải đánh nhiều kẻ thù cùng lúc.",
   boi: [
@@ -169,7 +169,7 @@ const CAU = [
   ]
 },
 {
-  n: 5, ch: 2, nam: "1960", ten: "Đại hội III", tap: 2,
+  n: 5, ch: 2, nam: "1960", ten: "Đại hội III", tap: 5,
   hoi: "Nội dung, ý nghĩa Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960).",
   cot: "Một đất nước bị chia đôi, hai miền có hai nhiệm vụ khác nhau, nhưng chung một mục tiêu là thống nhất. Đại hội III biến tình thế bị chia cắt thành một chiến lược.",
   boi: [
@@ -205,7 +205,7 @@ const CAU = [
   sua: ["Câu về tính chất Đại hội trong đề cương bị thiếu chữ. Nguyên ý là đại hội xây dựng chủ nghĩa xã hội ở miền Bắc và đấu tranh hòa bình <b>thống nhất</b> nước nhà."]
 },
 {
-  n: 6, ch: 3, nam: "1979–1986", ten: "Ba bước đột phá đổi mới kinh tế", tap: 3,
+  n: 6, ch: 3, nam: "1979–1986", ten: "Ba bước đột phá đổi mới kinh tế", tap: 6,
   hoi: "Nội dung cơ bản và ý nghĩa của ba bước đột phá đổi mới kinh tế của Đảng thể hiện tại: Hội nghị Trung ương 6 (8/1979), Hội nghị Trung ương 8 (6/1985) và Hội nghị Bộ Chính trị (8/1986).",
   cot: "Đổi mới không bật ra trong một ngày. Nó đi từ cởi trói sản xuất, sang phá cơ chế bao cấp, rồi tới thay đổi quan niệm về nền kinh tế. Mỗi bước đều học từ thực tiễn, kể cả từ thất bại.",
   boi: [
@@ -241,7 +241,7 @@ const CAU = [
   ]
 },
 {
-  n: 7, ch: 3, nam: "1986", ten: "Đại hội VI và đường lối Đổi mới", tap: 3,
+  n: 7, ch: 3, nam: "1986", ten: "Đại hội VI và đường lối Đổi mới", tap: 7,
   hoi: "Hoàn cảnh lịch sử, nội dung và ý nghĩa của đường lối đổi mới về kinh tế tại Đại hội đại biểu toàn quốc lần thứ VI của Đảng (12/1986).",
   cot: "Đại hội dám nhìn thẳng vào sự thật, nhận sai trước dân, rồi đổi cách nghĩ về kinh tế: thừa nhận nhiều thành phần, thừa nhận hàng hóa và thị trường.",
   boi: [
@@ -282,7 +282,7 @@ const CAU = [
   ]
 },
 {
-  n: 8, ch: 3, nam: "1996", ten: "Quan điểm công nghiệp hóa của Đại hội VIII", tap: 4,
+  n: 8, ch: 3, nam: "1996", ten: "Quan điểm công nghiệp hóa của Đại hội VIII", tap: 8,
   hoi: "Các quan điểm về công nghiệp hóa của Đảng được nêu tại Đại hội đại biểu toàn quốc lần thứ VIII (1996).",
   cot: "Công nghiệp hóa không còn là việc riêng của Nhà nước theo mệnh lệnh kế hoạch. Nó là việc của toàn dân, lấy con người làm gốc, khoa học làm động lực, hiệu quả làm thước đo.",
   boi: [
@@ -321,7 +321,7 @@ const CAU = [
   ]
 },
 {
-  n: 9, ch: 3, nam: "1998", ten: "Quan điểm văn hóa của Trung ương 5 khóa VIII", tap: 5,
+  n: 9, ch: 3, nam: "1998", ten: "Quan điểm văn hóa của Trung ương 5 khóa VIII", tap: 9,
   hoi: "Các quan điểm về văn hóa của Đảng tại Hội nghị Trung ương 5 khóa VIII (1998).",
   cot: "Khi đất nước bắt đầu giàu lên và mở cửa, câu hỏi trở thành: giàu lên để trở thành ai? Văn hóa được đặt vào chỗ nền tảng, mục tiêu và động lực.",
   boi: [
@@ -358,7 +358,7 @@ const CAU = [
   ]
 },
 {
-  n: 10, ch: 3, nam: "2011", ten: "Đặc trưng xã hội XHCN trong Cương lĩnh 2011", tap: 5,
+  n: 10, ch: 3, nam: "2011", ten: "Đặc trưng xã hội XHCN trong Cương lĩnh 2011", tap: 10,
   hoi: "Các đặc trưng của xã hội XHCN do nhân dân ta xây dựng được xác định trong Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (bổ sung và phát triển năm 2011) được thông qua tại Đại hội XI (2011). Từ đó rút ra ý nghĩa của nó đối với quá trình đổi mới của nước ta hiện nay.",
   cot: "Từ 6 đặc trưng (1991) lên 8 đặc trưng (2011). Hai chỗ đáng chú ý nhất: chủ nhân của xã hội mở rộng thành “nhân dân”, và Nhà nước pháp quyền trở thành một đặc trưng.",
   boi: [
@@ -399,7 +399,7 @@ const CAU = [
   ]
 },
 {
-  n: 11, ch: 3, nam: "2017", ten: "Kinh tế tư nhân là một động lực quan trọng", tap: 4,
+  n: 11, ch: 3, nam: "2017", ten: "Kinh tế tư nhân là một động lực quan trọng", tap: 11,
   hoi: "Quan điểm của Đảng về phát triển kinh tế tư nhân trở thành một động lực quan trọng của nền kinh tế thị trường định hướng XHCN tại Hội nghị Trung ương 5 khóa XII (2017).",
   cot: "Từ đối tượng phải cải tạo, kinh tế tư nhân được thừa nhận, rồi được xem là một động lực quan trọng. Đó là ba mươi năm đổi cách nhìn về người dân làm ăn.",
   boi: [
